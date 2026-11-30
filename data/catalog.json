@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T00:14:44+00:00",
+ "generated": "2026-11-30T08:27:52+00:00",
  "items": [
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
@@ -88,15 +88,7 @@
    "photo": "img/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
    "photo_xl": "img/xl/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
    "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
+   "days": null
   },
   {
    "uri": "day/detskaya-novogodnyaya-elka",
@@ -112,6 +104,35 @@
    "photo_xl": "img/xl/detskaya-novogodnyaya-elka.jpg",
    "age_min": 0,
    "days": null
+  },
+  {
+   "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
+   "title": "Новогодняя экскурсия по Неве",
+   "price_from": 1800,
+   "duration": "1 час",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
+   "next_time": 1796382000,
+   "tags": [
+    "newyear",
+    "water",
+    "kids",
+    "cozy",
+    "short"
+   ],
+   "format": "Теплоход",
+   "photo": "img/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
+   "photo_xl": "img/xl/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "uri": "avtobusnye-ehkskursii/novogodnij-kronshtadt",
@@ -228,35 +249,6 @@
    "days": null
   },
   {
-   "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
-   "title": "Новогодняя экскурсия по Неве",
-   "price_from": 1800,
-   "duration": "1 час",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "next_time": 1796382000,
-   "tags": [
-    "newyear",
-    "water",
-    "kids",
-    "cozy",
-    "short"
-   ],
-   "format": "Теплоход",
-   "photo": "img/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "photo_xl": "img/xl/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/rozhdestvenskie-istorii",
    "title": "«Рождественские истории Петербурга» c мастер-классом",
    "price_from": 3650,
@@ -357,25 +349,25 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/avtobusnaya-ekskursiya-v-pushkin",
-   "title": "Автобусная экскурсия в Пушкин с посещением Янтарной комнаты",
-   "price_from": 3850,
-   "duration": "от 5,5 до 6 часов",
+   "uri": "avtobusnye-ehkskursii/ekskursiya-v-kronshtadt",
+   "title": "Экскурсия в Кронштадт с водной прогулкой по фортам",
+   "price_from": 2490,
+   "duration": "от 6 до 6,5 часов",
    "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnaya-ekskursiya-v-pushkin/avtobusnye-ehkskursii:avtobusnaya-ekskursiya-v-pushkin_min.jpg",
+   "img": "https://nevatrip.ru/assets/img/e/ekskursiya-v-kronshtadt/ekskursiya-v-kronshtadt-1.jpg",
    "next_time": 1796202000,
-   "tags": [
-    "palace",
-    "trip",
-    "history"
-   ],
-   "format": "Выезд",
-   "photo": "img/avtobusnaya-ekskursiya-v-pushkin.jpg",
-   "photo_xl": "img/xl/avtobusnaya-ekskursiya-v-pushkin.jpg",
+   "tags": [],
+   "format": "",
+   "photo": "img/ekskursiya-v-kronshtadt.jpg",
+   "photo_xl": "img/xl/ekskursiya-v-kronshtadt.jpg",
    "age_min": 0,
    "days": [
+    0,
+    1,
     2,
+    3,
     4,
+    5,
     6
    ]
   },
@@ -404,19 +396,27 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/ekskursiya-v-kronshtadt",
-   "title": "Экскурсия в Кронштадт с водной прогулкой по фортам",
-   "price_from": 2490,
-   "duration": "от 6 до 6,5 часов",
+   "uri": "avtobusnye-ehkskursii/avtobusnaya-ekskursiya-v-pushkin",
+   "title": "Автобусная экскурсия в Пушкин с посещением Янтарной комнаты",
+   "price_from": 3850,
+   "duration": "от 5,5 до 6 часов",
    "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/ekskursiya-v-kronshtadt/ekskursiya-v-kronshtadt-1.jpg",
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnaya-ekskursiya-v-pushkin/avtobusnye-ehkskursii:avtobusnaya-ekskursiya-v-pushkin_min.jpg",
    "next_time": 1796202000,
-   "tags": [],
-   "format": "",
-   "photo": "img/ekskursiya-v-kronshtadt.jpg",
-   "photo_xl": "img/xl/ekskursiya-v-kronshtadt.jpg",
+   "tags": [
+    "palace",
+    "trip",
+    "history"
+   ],
+   "format": "Выезд",
+   "photo": "img/avtobusnaya-ekskursiya-v-pushkin.jpg",
+   "photo_xl": "img/xl/avtobusnaya-ekskursiya-v-pushkin.jpg",
    "age_min": 0,
-   "days": null
+   "days": [
+    2,
+    4,
+    6
+   ]
   },
   {
    "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu",
@@ -425,7 +425,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1796025600,
+   "next_time": 1796049000,
    "tags": [
     "guide",
     "short"
@@ -755,7 +755,7 @@
    "duration": "от 3 до 3,5 часов",
    "duration_sec": 10800,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "next_time": 1796025600,
+   "next_time": 1796112000,
    "tags": [
     "guide",
     "history"
@@ -824,7 +824,7 @@
    "duration": " 6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/ekskursiya-v-pushkin-s-poseshcheniem-liceya.jpg",
-   "next_time": 1796023800,
+   "next_time": 1796110200,
    "tags": [
     "palace",
     "trip",
