@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T08:27:52+00:00",
+ "generated": "2026-11-30T22:34:52+00:00",
  "items": [
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
@@ -21,39 +21,6 @@
    "photo_xl": "img/xl/ehkskursiya-v-novogodnyuyu-noch.jpg",
    "age_min": 0,
    "days": null
-  },
-  {
-   "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
-   "title": "Рождественский ужин-круиз по Неве",
-   "price_from": 2000,
-   "duration": "1 час 30 минут",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "next_time": 1796230800,
-   "tags": [
-    "food",
-    "newyear",
-    "lights",
-    "water",
-    "cozy",
-    "music",
-    "night",
-    "short"
-   ],
-   "format": "Теплоход",
-   "photo": "img/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "photo_xl": "img/xl/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "photo_inv": "img/inv/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
   },
   {
    "uri": "day/katolicheskoe-rozhdestvo-v-peterburge",
@@ -78,7 +45,7 @@
   {
    "uri": "avtobusnye-ehkskursii/obzornaya-ekskursiya-i-tropa-deda-moroza",
    "title": "Обзорная экскурсия по Петербургу и сказочная тропа Деда Мороза",
-   "price_from": 1900,
+   "price_from": 1890,
    "duration": "2 часа",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/image.jpg",
@@ -104,35 +71,6 @@
    "photo_xl": "img/xl/detskaya-novogodnyaya-elka.jpg",
    "age_min": 0,
    "days": null
-  },
-  {
-   "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
-   "title": "Новогодняя экскурсия по Неве",
-   "price_from": 1800,
-   "duration": "1 час",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "next_time": 1796382000,
-   "tags": [
-    "newyear",
-    "water",
-    "kids",
-    "cozy",
-    "short"
-   ],
-   "format": "Теплоход",
-   "photo": "img/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "photo_xl": "img/xl/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
   },
   {
    "uri": "avtobusnye-ehkskursii/novogodnij-kronshtadt",
@@ -276,7 +214,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-avtobusnaya-ekskursiya-sankt-peterburg.jpg",
-   "next_time": 1796038200,
+   "next_time": 1796124600,
    "tags": [
     "guide",
     "history",
@@ -327,7 +265,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1796049000,
+   "next_time": 1796135400,
    "tags": [
     "mystic",
     "night",
@@ -361,15 +299,7 @@
    "photo": "img/ekskursiya-v-kronshtadt.jpg",
    "photo_xl": "img/xl/ekskursiya-v-kronshtadt.jpg",
    "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
+   "days": null
   },
   {
    "uri": "avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-v-strelnu",
@@ -378,7 +308,7 @@
    "duration": "5 часов",
    "duration_sec": 17999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-v-strelnu.jpg",
-   "next_time": 1796031900,
+   "next_time": 1796291100,
    "tags": [
     "palace",
     "trip",
@@ -425,7 +355,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1796049000,
+   "next_time": 1796112000,
    "tags": [
     "guide",
     "short"
@@ -496,7 +426,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1796050800,
+   "next_time": 1796137200,
    "tags": [
     "night",
     "guide"
@@ -519,7 +449,7 @@
    "uri": "avtobusnye-ehkskursii/ekskursiya-v-kronshtadt-morskoy-sobor-ostrov-fortov",
    "title": "Экскурсия в Кронштадт: Морской собор и парк «Остров фортов»",
    "price_from": 2400,
-   "duration": "от 5 до 6 часов",
+   "duration": "6 часов",
    "duration_sec": 18001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2260167989-1.jpg",
    "next_time": 1796120100,
@@ -548,13 +478,21 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 9000,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
-   "next_time": 1796038200,
+   "next_time": 1796124600,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
    "photo_xl": "img/xl/obzornaya-ekskursiya-marchellis.jpg",
    "age_min": 0,
-   "days": null
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "uri": "avtobusnye-ehkskursii/ehkskursiya-v-lomonosov",
@@ -610,7 +548,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/obzornaya-ekskursiya-po-peterburgu-1.jpg",
-   "next_time": 1796031000,
+   "next_time": 1796117400,
    "tags": [
     "guide",
     "short"
@@ -733,7 +671,7 @@
    "duration": "от 12 до 13 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2688176861-1.jpg",
-   "next_time": 1796101200,
+   "next_time": 1796446800,
    "tags": [
     "trip",
     "history",
