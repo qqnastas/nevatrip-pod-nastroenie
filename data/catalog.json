@@ -1,6 +1,68 @@
 {
- "generated": "2026-12-04T08:37:29+00:00",
+ "generated": "2026-12-04T17:58:25+00:00",
  "items": [
+  {
+   "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
+   "title": "Рождественский ужин-круиз по Неве",
+   "price_from": 2500,
+   "duration": "1 час 30 минут",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "next_time": 1796482800,
+   "tags": [
+    "food",
+    "newyear",
+    "lights",
+    "water",
+    "cozy",
+    "music",
+    "night",
+    "short"
+   ],
+   "format": "Теплоход",
+   "photo": "img/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "photo_xl": "img/xl/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "photo_inv": "img/inv/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
+   "title": "Новогодняя экскурсия по Неве",
+   "price_from": 1800,
+   "duration": "1 час",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
+   "next_time": 1796468400,
+   "tags": [
+    "newyear",
+    "water",
+    "kids",
+    "cozy",
+    "short"
+   ],
+   "format": "Теплоход",
+   "photo": "img/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
+   "photo_xl": "img/xl/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
    "title": "Волшебная встреча Нового года 2027",
@@ -41,68 +103,6 @@
    "photo_xl": "img/xl/katolicheskoe-rozhdestvo-v-peterburge.jpg",
    "age_min": 0,
    "days": null
-  },
-  {
-   "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
-   "title": "Рождественский ужин-круиз по Неве",
-   "price_from": 2500,
-   "duration": "1 час 30 минут",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "next_time": 1796396400,
-   "tags": [
-    "food",
-    "newyear",
-    "lights",
-    "water",
-    "cozy",
-    "music",
-    "night",
-    "short"
-   ],
-   "format": "Теплоход",
-   "photo": "img/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "photo_xl": "img/xl/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "photo_inv": "img/inv/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
-   "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
-   "title": "Новогодняя экскурсия по Неве",
-   "price_from": 1800,
-   "duration": "1 час",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "next_time": 1796382000,
-   "tags": [
-    "newyear",
-    "water",
-    "kids",
-    "cozy",
-    "short"
-   ],
-   "format": "Теплоход",
-   "photo": "img/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "photo_xl": "img/xl/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
   },
   {
    "uri": "day/detskaya-novogodnyaya-elka",
@@ -299,7 +299,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2364847881-1.jpg",
-   "next_time": 1796383800,
+   "next_time": 1796470200,
    "tags": [
     "guide",
     "history",
@@ -326,7 +326,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1796376600,
+   "next_time": 1796463000,
    "tags": [
     "guide",
     "short"
@@ -376,7 +376,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1796394600,
+   "next_time": 1796481000,
    "tags": [
     "mystic",
     "night",
@@ -428,7 +428,7 @@
    "duration": "от 5 до 5,5 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2567485577-1.jpg",
-   "next_time": 1796374800,
+   "next_time": 1796547600,
    "tags": [
     "palace",
     "trip",
@@ -451,7 +451,7 @@
    "duration": "6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2590469661-1.jpg",
-   "next_time": 1796374800,
+   "next_time": 1796547600,
    "tags": [],
    "format": "",
    "photo": "img/ekskursiya-v-kronshtadt.jpg",
@@ -474,7 +474,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1796394600,
+   "next_time": 1796457600,
    "tags": [
     "guide",
     "short"
@@ -568,7 +568,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1796396400,
+   "next_time": 1796482800,
    "tags": [
     "night",
     "guide"
@@ -594,7 +594,7 @@
    "duration": "6 часов",
    "duration_sec": 18001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2260167989-1.jpg",
-   "next_time": 1796379300,
+   "next_time": 1796465700,
    "tags": [
     "trip",
     "history"
@@ -620,21 +620,13 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 9000,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
-   "next_time": 1796383800,
+   "next_time": 1796470200,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
    "photo_xl": "img/xl/obzornaya-ekskursiya-marchellis.jpg",
    "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
+   "days": null
   },
   {
    "uri": "avtobusnye-ehkskursii/ehkskursiya-v-gatchinu",
@@ -667,7 +659,7 @@
    "duration": "10 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2733139345-3.jpg",
-   "next_time": 1796450400,
+   "next_time": 1797055200,
    "tags": [
     "trip",
     "history",
@@ -690,7 +682,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
-   "next_time": 1796376600,
+   "next_time": 1796463000,
    "tags": [
     "guide",
     "museum",
@@ -764,7 +756,7 @@
    "duration": "от 12 до 13 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2688176861-1.jpg",
-   "next_time": 1796446800,
+   "next_time": 1796706000,
    "tags": [
     "trip",
     "history",
@@ -883,7 +875,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-v-kunstkameru.jpg",
-   "next_time": 1796380200,
+   "next_time": 1796466600,
    "tags": [
     "museum",
     "indoor",
@@ -956,7 +948,7 @@
    "duration": "2 часа",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/17ee48cc-b590-45a2-8e81-c7c372bd81bf-1.jpg",
-   "next_time": 1796387400,
+   "next_time": 1796466600,
    "tags": [
     "palace",
     "indoor",
@@ -981,7 +973,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-na-kreyser-avrora-1.jpg",
-   "next_time": 1796385600,
+   "next_time": 1796457600,
    "tags": [
     "museum",
     "history",
@@ -1006,7 +998,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/4aaebd9d-ad8b-4f5c-83fb-872b0c770b44-1.jpg",
-   "next_time": 1796380200,
+   "next_time": 1796466600,
    "tags": [
     "museum",
     "indoor",
@@ -1030,7 +1022,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/peshie-ekskursii/shutterstock_109813364-1.jpg",
-   "next_time": 1796380200,
+   "next_time": 1796466600,
    "tags": [
     "museum",
     "indoor",
