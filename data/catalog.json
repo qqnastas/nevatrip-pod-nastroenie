@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T09:04:18+00:00",
+ "generated": "2026-12-05T17:59:04+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -8,7 +8,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "next_time": 1796482800,
+   "next_time": 1796569200,
    "tags": [
     "food",
     "newyear",
@@ -41,7 +41,7 @@
    "duration": "1 час",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "next_time": 1796468400,
+   "next_time": 1796547600,
    "tags": [
     "newyear",
     "water",
@@ -85,6 +85,21 @@
    "days": null
   },
   {
+   "uri": "day/detskaya-novogodnyaya-elka",
+   "title": "Детская новогодняя елка",
+   "price_from": 1790,
+   "duration": "2 часа (спектакль 50 мин.)",
+   "duration_sec": null,
+   "img": "https://nevatrip.ru/assets/img/e/day/16-1.jpg",
+   "next_time": 1799055000,
+   "tags": [],
+   "format": "",
+   "photo": "img/detskaya-novogodnyaya-elka.jpg",
+   "photo_xl": "img/xl/detskaya-novogodnyaya-elka.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
    "uri": "day/katolicheskoe-rozhdestvo-v-peterburge",
    "title": "Католическое рождество в Петербурге — специальный рейс 24 декабря 2026",
    "price_from": 1890,
@@ -101,21 +116,6 @@
    "format": "Автобус",
    "photo": "img/katolicheskoe-rozhdestvo-v-peterburge.jpg",
    "photo_xl": "img/xl/katolicheskoe-rozhdestvo-v-peterburge.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
-   "uri": "day/detskaya-novogodnyaya-elka",
-   "title": "Детская новогодняя елка",
-   "price_from": 1790,
-   "duration": "2 часа (спектакль 50 мин.)",
-   "duration_sec": null,
-   "img": "https://nevatrip.ru/assets/img/e/day/16-1.jpg",
-   "next_time": 1799055000,
-   "tags": [],
-   "format": "",
-   "photo": "img/detskaya-novogodnyaya-elka.jpg",
-   "photo_xl": "img/xl/detskaya-novogodnyaya-elka.jpg",
    "age_min": 0,
    "days": null
   },
@@ -282,7 +282,15 @@
    "photo": "img/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
    "photo_xl": "img/xl/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
    "age_min": 0,
-   "days": null
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "uri": "avtobusnye-ehkskursii/obzornaya-avtobusnaya-ekskursiya-sankt-peterburg",
@@ -291,7 +299,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2364847881-1.jpg",
-   "next_time": 1796470200,
+   "next_time": 1796556600,
    "tags": [
     "guide",
     "history",
@@ -318,7 +326,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1796463000,
+   "next_time": 1796549400,
    "tags": [
     "guide",
     "short"
@@ -368,7 +376,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1796481000,
+   "next_time": 1796567400,
    "tags": [
     "mystic",
     "night",
@@ -443,7 +451,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1796481000,
+   "next_time": 1796544000,
    "tags": [
     "guide",
     "short"
@@ -475,7 +483,38 @@
    "photo": "img/ekskursiya-v-kronshtadt.jpg",
    "photo_xl": "img/xl/ekskursiya-v-kronshtadt.jpg",
    "age_min": 0,
-   "days": null
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "uri": "avtobusnye-ehkskursii/ehkskursiya-v-lomonosov",
+   "title": "Экскурсия в Ораниенбаум (Ломоносов)",
+   "price_from": 4150,
+   "duration": "от 6 до 6,5 часов",
+   "duration_sec": 35999,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2584897311-1.jpg",
+   "next_time": 1796893200,
+   "tags": [
+    "palace",
+    "trip",
+    "history",
+    "guide"
+   ],
+   "format": "Выезд",
+   "photo": "img/ehkskursiya-v-lomonosov.jpg",
+   "photo_xl": "img/xl/ehkskursiya-v-lomonosov.jpg",
+   "age_min": 0,
+   "days": [
+    3,
+    5
+   ]
   },
   {
    "uri": "avtobusnye-ehkskursii/ehkskursiya-v-gatchinu",
@@ -553,7 +592,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1796482800,
+   "next_time": 1796569200,
    "tags": [
     "night",
     "guide"
@@ -579,7 +618,7 @@
    "duration": "6 часов",
    "duration_sec": 18001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2260167989-1.jpg",
-   "next_time": 1796465700,
+   "next_time": 1796552100,
    "tags": [
     "trip",
     "history"
@@ -605,21 +644,13 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 9000,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
-   "next_time": 1796470200,
+   "next_time": 1796556600,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
    "photo_xl": "img/xl/obzornaya-ekskursiya-marchellis.jpg",
    "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
+   "days": null
   },
   {
    "uri": "avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-v-staruyu-ladogu",
@@ -651,7 +682,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
-   "next_time": 1796463000,
+   "next_time": 1796722200,
    "tags": [
     "guide",
     "museum",
@@ -703,7 +734,7 @@
    "duration": "от 3,5 до 4 часов",
    "duration_sec": 17999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1498702052-1.jpg",
-   "next_time": 1796464800,
+   "next_time": 1796724000,
    "tags": [
     "palace",
     "history",
@@ -844,7 +875,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-v-kunstkameru.jpg",
-   "next_time": 1796466600,
+   "next_time": 1796725800,
    "tags": [
     "museum",
     "indoor",
@@ -861,6 +892,28 @@
     4,
     5,
     6
+   ]
+  },
+  {
+   "uri": "muzei/obzornaya-ekskursiya-po-russkomu-muzeyu",
+   "title": "Обзорная экскурсия по Русскому музею",
+   "price_from": 1920,
+   "duration": "от 1 часа 30 минут до 2 часов",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/muzei/shutterstock_2509233295-1.jpg",
+   "next_time": 1797066000,
+   "tags": [
+    "museum",
+    "indoor",
+    "guide",
+    "short"
+   ],
+   "format": "Пешком",
+   "photo": "img/obzornaya-ekskursiya-po-russkomu-muzeyu.jpg",
+   "photo_xl": "img/xl/obzornaya-ekskursiya-po-russkomu-muzeyu.jpg",
+   "age_min": 0,
+   "days": [
+    5
    ]
   },
   {
@@ -895,7 +948,7 @@
    "duration": "2 часа",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/17ee48cc-b590-45a2-8e81-c7c372bd81bf-1.jpg",
-   "next_time": 1796466600,
+   "next_time": 1796549400,
    "tags": [
     "palace",
     "indoor",
@@ -920,7 +973,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-na-kreyser-avrora-1.jpg",
-   "next_time": 1796472000,
+   "next_time": 1796803200,
    "tags": [
     "museum",
     "history",
@@ -945,7 +998,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/4aaebd9d-ad8b-4f5c-83fb-872b0c770b44-1.jpg",
-   "next_time": 1796466600,
+   "next_time": 1796985000,
    "tags": [
     "museum",
     "indoor",
@@ -969,7 +1022,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/peshie-ekskursii/shutterstock_109813364-1.jpg",
-   "next_time": 1796466600,
+   "next_time": 1796985000,
    "tags": [
     "museum",
     "indoor",

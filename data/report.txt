@@ -1,4 +1,4 @@
-Активных: 43, пропущено: 11. Теги из: Google-таблица
+Активных: 45, пропущено: 9. Теги из: Google-таблица
 
 Активные без тегов (не участвуют в подборе):
   day/detskaya-novogodnyaya-elka
@@ -8,5 +8,4 @@
   avtobusnye-ehkskursii/obzornaya-ekskursiya-marchellis
 
 В таблице есть, среди активных нет:
-  avtobusnye-ehkskursii/ehkskursiya-v-lomonosov  (дата в прошлом)
-  muzei/obzornaya-ekskursiya-po-russkomu-muzeyu  (дата в прошлом)
+  нет
