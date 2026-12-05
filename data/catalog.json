@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T00:58:22+00:00",
+ "generated": "2026-12-05T09:04:18+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -282,15 +282,7 @@
    "photo": "img/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
    "photo_xl": "img/xl/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
    "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
+   "days": null
   },
   {
    "uri": "avtobusnye-ehkskursii/obzornaya-avtobusnaya-ekskursiya-sankt-peterburg",
@@ -352,7 +344,7 @@
    "duration": "11 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2621995737-1.jpg",
-   "next_time": 1796449500,
+   "next_time": 1796708700,
    "tags": [
     "trip",
     "history",
@@ -445,36 +437,13 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/ekskursiya-v-kronshtadt",
-   "title": "Экскурсия в Кронштадт с водной прогулкой по фортам",
-   "price_from": 2490,
-   "duration": "6 часов",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2590469661-1.jpg",
-   "next_time": 1796547600,
-   "tags": [],
-   "format": "",
-   "photo": "img/ekskursiya-v-kronshtadt.jpg",
-   "photo_xl": "img/xl/ekskursiya-v-kronshtadt.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu",
    "title": "Обзорная экскурсия на автобусе по центру Санкт-Петербурга",
    "price_from": 890,
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1796457600,
+   "next_time": 1796481000,
    "tags": [
     "guide",
     "short"
@@ -494,13 +463,28 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/ehkskursiya-v-lomonosov",
-   "title": "Экскурсия в Ораниенбаум (Ломоносов)",
-   "price_from": 4150,
-   "duration": "от 6 до 6,5 часов",
+   "uri": "avtobusnye-ehkskursii/ekskursiya-v-kronshtadt",
+   "title": "Экскурсия в Кронштадт с водной прогулкой по фортам",
+   "price_from": 2490,
+   "duration": "6 часов",
    "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2584897311-1.jpg",
-   "next_time": 1796461200,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2590469661-1.jpg",
+   "next_time": 1796547600,
+   "tags": [],
+   "format": "",
+   "photo": "img/ekskursiya-v-kronshtadt.jpg",
+   "photo_xl": "img/xl/ekskursiya-v-kronshtadt.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
+   "uri": "avtobusnye-ehkskursii/ehkskursiya-v-gatchinu",
+   "title": "Экскурсия в Гатчину — парк и дворец, павильоны",
+   "price_from": 3750,
+   "duration": "6 часов 30 минут",
+   "duration_sec": 35999,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2735742367-1.jpg",
+   "next_time": 1796544900,
    "tags": [
     "palace",
     "trip",
@@ -508,12 +492,13 @@
     "guide"
    ],
    "format": "Выезд",
-   "photo": "img/ehkskursiya-v-lomonosov.jpg",
-   "photo_xl": "img/xl/ehkskursiya-v-lomonosov.jpg",
+   "photo": "img/ehkskursiya-v-gatchinu.jpg",
+   "photo_xl": "img/xl/ehkskursiya-v-gatchinu.jpg",
    "age_min": 0,
    "days": [
-    3,
-    5
+    2,
+    4,
+    6
    ]
   },
   {
@@ -637,30 +622,6 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/ehkskursiya-v-gatchinu",
-   "title": "Экскурсия в Гатчину — парк и дворец, павильоны",
-   "price_from": 3750,
-   "duration": "6 часов 30 минут",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2735742367-1.jpg",
-   "next_time": 1796544900,
-   "tags": [
-    "palace",
-    "trip",
-    "history",
-    "guide"
-   ],
-   "format": "Выезд",
-   "photo": "img/ehkskursiya-v-gatchinu.jpg",
-   "photo_xl": "img/xl/ehkskursiya-v-gatchinu.jpg",
-   "age_min": 0,
-   "days": [
-    2,
-    4,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-v-staruyu-ladogu",
    "title": "Экскурсия в Старую Ладогу",
    "price_from": 3890,
@@ -717,7 +678,7 @@
    "duration": "6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2733432683-1.jpg",
-   "next_time": 1796459400,
+   "next_time": 1796718600,
    "tags": [
     "palace",
     "trip",
@@ -786,7 +747,7 @@
    "duration": "от 3 до 3,5 часов",
    "duration_sec": 10800,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "next_time": 1796457600,
+   "next_time": 1796544000,
    "tags": [
     "guide",
     "history"
@@ -855,7 +816,7 @@
    "duration": " 6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1277641705-1.jpg",
-   "next_time": 1796455800,
+   "next_time": 1796542200,
    "tags": [
     "palace",
     "trip",
@@ -903,35 +864,13 @@
    ]
   },
   {
-   "uri": "muzei/obzornaya-ekskursiya-po-russkomu-muzeyu",
-   "title": "Обзорная экскурсия по Русскому музею",
-   "price_from": 1920,
-   "duration": "от 1 часа 30 минут до 2 часов",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/muzei/shutterstock_2509233295-1.jpg",
-   "next_time": 1796461200,
-   "tags": [
-    "museum",
-    "indoor",
-    "guide",
-    "short"
-   ],
-   "format": "Пешком",
-   "photo": "img/obzornaya-ekskursiya-po-russkomu-muzeyu.jpg",
-   "photo_xl": "img/xl/obzornaya-ekskursiya-po-russkomu-muzeyu.jpg",
-   "age_min": 0,
-   "days": [
-    5
-   ]
-  },
-  {
    "uri": "peshie-ekskursii/posledniy-put-aleksandra-ii",
    "title": "Историческая экскурсия «Последний путь Александра II»",
    "price_from": 2250,
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/day/posledniy-put-aleksandra-ii-1.jpg",
-   "next_time": 1796459400,
+   "next_time": 1797064200,
    "tags": [
     "history",
     "guide"
@@ -981,7 +920,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-na-kreyser-avrora-1.jpg",
-   "next_time": 1796457600,
+   "next_time": 1796472000,
    "tags": [
     "museum",
     "history",
