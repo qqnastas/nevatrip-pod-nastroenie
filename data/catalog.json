@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:26:32+00:00",
+ "generated": "2026-12-09T20:58:12+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -41,7 +41,7 @@
    "duration": "1 час",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "next_time": 1796986800,
+   "next_time": 1796979600,
    "tags": [
     "newyear",
     "water",
@@ -85,21 +85,6 @@
    "days": null
   },
   {
-   "uri": "day/detskaya-novogodnyaya-elka",
-   "title": "Детская новогодняя елка",
-   "price_from": 1790,
-   "duration": "2 часа (спектакль 50 мин.)",
-   "duration_sec": null,
-   "img": "https://nevatrip.ru/assets/img/e/day/16-1.jpg",
-   "next_time": 1799055000,
-   "tags": [],
-   "format": "",
-   "photo": "img/detskaya-novogodnyaya-elka.jpg",
-   "photo_xl": "img/xl/detskaya-novogodnyaya-elka.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
    "uri": "day/katolicheskoe-rozhdestvo-v-peterburge",
    "title": "Католическое рождество в Петербурге — специальный рейс 24 декабря 2026",
    "price_from": 1890,
@@ -116,6 +101,36 @@
    "format": "Автобус",
    "photo": "img/katolicheskoe-rozhdestvo-v-peterburge.jpg",
    "photo_xl": "img/xl/katolicheskoe-rozhdestvo-v-peterburge.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
+   "uri": "day/detskaya-novogodnyaya-elka",
+   "title": "Детская новогодняя елка",
+   "price_from": 1790,
+   "duration": "2 часа (спектакль 50 мин.)",
+   "duration_sec": null,
+   "img": "https://nevatrip.ru/assets/img/e/day/16-1.jpg",
+   "next_time": 1799055000,
+   "tags": [],
+   "format": "",
+   "photo": "img/detskaya-novogodnyaya-elka.jpg",
+   "photo_xl": "img/xl/detskaya-novogodnyaya-elka.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
+   "uri": "day/novogodnyaya-noch-v-peterburge-s-furshetom",
+   "title": "Новогодняя ночь 2027 в Петербурге — автобусная экскурсия с фуршетом",
+   "price_from": 6000,
+   "duration": "от 4,5 до 5 часов",
+   "duration_sec": 35999,
+   "img": "https://nevatrip.ru/assets/img/e/novyj-god-v-peterburge/avtobusnaya-ekskursiya-pod-novyj-god.jpg",
+   "next_time": 1798740000,
+   "tags": [],
+   "format": "",
+   "photo": "img/novogodnyaya-noch-v-peterburge-s-furshetom.jpg",
+   "photo_xl": "img/xl/novogodnyaya-noch-v-peterburge-s-furshetom.jpg",
    "age_min": 0,
    "days": null
   },
@@ -299,7 +314,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2364847881-1.jpg",
-   "next_time": 1796815800,
+   "next_time": 1796902200,
    "tags": [
     "guide",
     "history",
@@ -320,27 +335,31 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/peterburg-ekskursii-vyborg",
-   "title": "Автобусная экскурсия в Выборг на 1 день",
-   "price_from": 3390,
-   "duration": "11 часов",
-   "duration_sec": 36001,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2621995737-1.jpg",
-   "next_time": 1796881500,
+   "uri": "avtobusnye-ehkskursii/misticheskij-peterburg-ekskursiya",
+   "title": "Экскурсия на автобусе «Мистический Петербург — мифы и легенды»",
+   "price_from": 790,
+   "duration": "от 2 до 2,5 часов",
+   "duration_sec": 10798,
+   "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
+   "next_time": 1796913000,
    "tags": [
-    "trip",
-    "history",
-    "guide"
+    "mystic",
+    "night",
+    "guide",
+    "history"
    ],
-   "format": "Выезд",
-   "photo": "img/peterburg-ekskursii-vyborg.jpg",
-   "photo_xl": "img/xl/peterburg-ekskursii-vyborg.jpg",
+   "format": "Автобус",
+   "photo": "img/misticheskij-peterburg-ekskursiya.jpg",
+   "photo_xl": "img/xl/misticheskij-peterburg-ekskursiya.jpg",
    "age_min": 0,
    "days": [
+    0,
     1,
+    2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -374,7 +393,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1796808600,
+   "next_time": 1796895000,
    "tags": [
     "guide",
     "short"
@@ -394,41 +413,13 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/misticheskij-peterburg-ekskursiya",
-   "title": "Экскурсия на автобусе «Мистический Петербург — мифы и легенды»",
-   "price_from": 790,
-   "duration": "от 2 до 2,5 часов",
-   "duration_sec": 10798,
-   "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1796826600,
-   "tags": [
-    "mystic",
-    "night",
-    "guide",
-    "history"
-   ],
-   "format": "Автобус",
-   "photo": "img/misticheskij-peterburg-ekskursiya.jpg",
-   "photo_xl": "img/xl/misticheskij-peterburg-ekskursiya.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu",
    "title": "Обзорная экскурсия на автобусе по центру Санкт-Петербурга",
    "price_from": 890,
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1796803200,
+   "next_time": 1796889600,
    "tags": [
     "guide",
     "short"
@@ -454,7 +445,7 @@
    "duration": "от 5 до 5,5 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2567485577-1.jpg",
-   "next_time": 1796806800,
+   "next_time": 1796979600,
    "tags": [
     "palace",
     "trip",
@@ -495,13 +486,58 @@
    ]
   },
   {
+   "uri": "avtobusnye-ehkskursii/ehkskursiya-v-lomonosov",
+   "title": "Экскурсия в Ораниенбаум (Ломоносов)",
+   "price_from": 4150,
+   "duration": "от 6 до 7 часов",
+   "duration_sec": 35999,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2584897311-1.jpg",
+   "next_time": 1796893200,
+   "tags": [
+    "palace",
+    "trip",
+    "history",
+    "guide"
+   ],
+   "format": "Выезд",
+   "photo": "img/ehkskursiya-v-lomonosov.jpg",
+   "photo_xl": "img/xl/ehkskursiya-v-lomonosov.jpg",
+   "age_min": 0,
+   "days": [
+    3,
+    5
+   ]
+  },
+  {
+   "uri": "avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-dvorcy-romanovyh",
+   "title": "Автобусная экскурсия «Дворцы Петербургской знати»",
+   "price_from": 2590,
+   "duration": "от 3,5 до 4 часов",
+   "duration_sec": 17999,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1498702052-1.jpg",
+   "next_time": 1797069600,
+   "tags": [
+    "palace",
+    "history",
+    "guide"
+   ],
+   "format": "Автобус",
+   "photo": "img/avtobusnaya-ehkskursiya-dvorcy-romanovyh.jpg",
+   "photo_xl": "img/xl/avtobusnaya-ehkskursiya-dvorcy-romanovyh.jpg",
+   "age_min": 0,
+   "days": [
+    1,
+    5
+   ]
+  },
+  {
    "uri": "avtobusnye-ehkskursii/avtobusnayia-ekskursiya-v-pushkin-pavlovsk",
    "title": "Экскурсия в Пушкин и Павловск",
    "price_from": 4750,
    "duration": "от 7,5 до 8 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2578375301-1.jpg",
-   "next_time": 1796801400,
+   "next_time": 1797406200,
    "tags": [
     "palace",
     "trip",
@@ -546,7 +582,7 @@
    "duration": "от 3 до 3,5 часов",
    "duration_sec": 10800,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "next_time": 1796803200,
+   "next_time": 1796889600,
    "tags": [
     "guide",
     "history"
@@ -572,7 +608,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1796828400,
+   "next_time": 1796914800,
    "tags": [
     "night",
     "guide"
@@ -598,7 +634,7 @@
    "duration": "6 часов",
    "duration_sec": 18001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2260167989-1.jpg",
-   "next_time": 1796897700,
+   "next_time": 1796984100,
    "tags": [
     "trip",
     "history"
@@ -624,7 +660,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 9000,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
-   "next_time": 1796815800,
+   "next_time": 1796902200,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
@@ -641,25 +677,26 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/ehkskursiya-v-lomonosov",
-   "title": "Экскурсия в Ораниенбаум (Ломоносов)",
-   "price_from": 4150,
-   "duration": "от 6 до 6,5 часов",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2584897311-1.jpg",
-   "next_time": 1796893200,
+   "uri": "avtobusnye-ehkskursii/peterburg-ekskursii-vyborg",
+   "title": "Автобусная экскурсия в Выборг на 1 день",
+   "price_from": 3390,
+   "duration": "11 часов",
+   "duration_sec": 36001,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2621995737-1.jpg",
+   "next_time": 1796881500,
    "tags": [
-    "palace",
     "trip",
     "history",
     "guide"
    ],
    "format": "Выезд",
-   "photo": "img/ehkskursiya-v-lomonosov.jpg",
-   "photo_xl": "img/xl/ehkskursiya-v-lomonosov.jpg",
+   "photo": "img/peterburg-ekskursii-vyborg.jpg",
+   "photo_xl": "img/xl/peterburg-ekskursii-vyborg.jpg",
    "age_min": 0,
    "days": [
+    1,
     3,
+    4,
     5
    ]
   },
@@ -687,13 +724,36 @@
    ]
   },
   {
+   "uri": "avtobusnye-ehkskursii/ekskursiya-v-kronshtadt",
+   "title": "Экскурсия в Кронштадт с водной прогулкой по фортам",
+   "price_from": 2490,
+   "duration": "6 часов",
+   "duration_sec": 35999,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2590469661-1.jpg",
+   "next_time": 1796979600,
+   "tags": [],
+   "format": "",
+   "photo": "img/ekskursiya-v-kronshtadt.jpg",
+   "photo_xl": "img/xl/ekskursiya-v-kronshtadt.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
    "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi",
    "title": "Обзорная экскурсия по Петербургу с посещением Эрмитажа",
    "price_from": 2050,
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
-   "next_time": 1796808600,
+   "next_time": 1796895000,
    "tags": [
     "guide",
     "museum",
@@ -711,43 +771,6 @@
     4,
     5,
     6
-   ]
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/ekskursiya-v-kronshtadt",
-   "title": "Экскурсия в Кронштадт с водной прогулкой по фортам",
-   "price_from": 2490,
-   "duration": "6 часов",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2590469661-1.jpg",
-   "next_time": 1796806800,
-   "tags": [],
-   "format": "",
-   "photo": "img/ekskursiya-v-kronshtadt.jpg",
-   "photo_xl": "img/xl/ekskursiya-v-kronshtadt.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-dvorcy-romanovyh",
-   "title": "Автобусная экскурсия «Дворцы Петербургской знати»",
-   "price_from": 2590,
-   "duration": "от 3,5 до 4 часов",
-   "duration_sec": 17999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1498702052-1.jpg",
-   "next_time": 1797069600,
-   "tags": [
-    "palace",
-    "history",
-    "guide"
-   ],
-   "format": "Автобус",
-   "photo": "img/avtobusnaya-ehkskursiya-dvorcy-romanovyh.jpg",
-   "photo_xl": "img/xl/avtobusnaya-ehkskursiya-dvorcy-romanovyh.jpg",
-   "age_min": 0,
-   "days": [
-    1,
-    5
    ]
   },
   {
@@ -825,7 +848,7 @@
    "duration": "10 часов ",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2384308627-1.jpg",
-   "next_time": 1796794200,
+   "next_time": 1797139800,
    "tags": [
     "trip",
     "history",
@@ -847,7 +870,7 @@
    "duration": " 6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1277641705-1.jpg",
-   "next_time": 1796801400,
+   "next_time": 1796887800,
    "tags": [
     "palace",
     "trip",
@@ -901,7 +924,7 @@
    "duration": "от 1 часа 30 минут до 2 часов",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/muzei/shutterstock_2509233295-1.jpg",
-   "next_time": 1797066000,
+   "next_time": 1797670800,
    "tags": [
     "museum",
     "indoor",
@@ -923,7 +946,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/day/posledniy-put-aleksandra-ii-1.jpg",
-   "next_time": 1797064200,
+   "next_time": 1797669000,
    "tags": [
     "history",
     "guide"
@@ -973,7 +996,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-na-kreyser-avrora-1.jpg",
-   "next_time": 1796803200,
+   "next_time": 1796976000,
    "tags": [
     "museum",
     "history",

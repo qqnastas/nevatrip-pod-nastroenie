@@ -1,7 +1,8 @@
-Активных: 45, пропущено: 9. Теги из: Google-таблица
+Активных: 46, пропущено: 8. Теги из: Google-таблица
 
 Активные без тегов (не участвуют в подборе):
   day/detskaya-novogodnyaya-elka
+  day/novogodnyaya-noch-v-peterburge-s-furshetom
   day/ledyanoy-drayv-po-neve-na-svp
   avtobusnye-ehkskursii/obzornaya-ekskursiya-i-tropa-deda-moroza
   avtobusnye-ehkskursii/obzornaya-ekskursiya-marchellis
