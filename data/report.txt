@@ -1,4 +1,4 @@
-Активных: 46, пропущено: 8. Теги из: Google-таблица
+Активных: 45, пропущено: 9. Теги из: Google-таблица
 
 Активные без тегов (не участвуют в подборе):
   day/detskaya-novogodnyaya-elka
@@ -9,4 +9,4 @@
   avtobusnye-ehkskursii/ekskursiya-v-kronshtadt
 
 В таблице есть, среди активных нет:
-  нет
+  avtobusnye-ehkskursii/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi  (дата в прошлом)
