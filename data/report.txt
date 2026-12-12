@@ -1,13 +1,16 @@
-Активных: 47, пропущено: 8. Теги из: Google-таблица
+Активных: 43, пропущено: 12. Теги из: Google-таблица
 
 Активные без тегов (не участвуют в подборе):
   day/detskaya-novogodnyaya-elka
   day/novogodnyaya-noch-v-peterburge-s-furshetom
-  day/ledyanoy-drayv-po-neve-na-svp
   avtobusnye-ehkskursii/obzornaya-ekskursiya-i-tropa-deda-moroza
+  day/ledyanoy-drayv-po-neve-na-svp
   avtobusnye-ehkskursii/ehkskursiya-v-gatchinu-na-avtobuse
   avtobusnye-ehkskursii/obzornaya-ekskursiya-marchellis
   avtobusnye-ehkskursii/ekskursiya-v-kronshtadt
 
 В таблице есть, среди активных нет:
-  нет
+  day/progulka-s-ekskursiey-na-teplohode-zimoy  (дата в прошлом)
+  peshie-ekskursii/ekskursiya-v-kunstkameru  (дата в прошлом)
+  peshie-ekskursii/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha  (дата в прошлом)
+  peshie-ekskursii/ekskursiya-v-zolotuyu-kladovuyu-ermitazha  (дата в прошлом)
