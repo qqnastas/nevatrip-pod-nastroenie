@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:05:55+00:00",
+ "generated": "2026-12-13T02:54:38+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -8,7 +8,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "next_time": 1797087600,
+   "next_time": 1797174000,
    "tags": [
     "food",
     "newyear",
@@ -23,6 +23,35 @@
    "photo": "img/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
    "photo_xl": "img/xl/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
    "photo_inv": "img/inv/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
+   "title": "Новогодняя экскурсия по Неве",
+   "price_from": 1800,
+   "duration": "1 час",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
+   "next_time": 1797152400,
+   "tags": [
+    "newyear",
+    "water",
+    "kids",
+    "cozy",
+    "short"
+   ],
+   "format": "Теплоход",
+   "photo": "img/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
+   "photo_xl": "img/xl/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
    "age_min": 0,
    "days": [
     0,
@@ -86,6 +115,27 @@
    "days": null
   },
   {
+   "uri": "avtobusnye-ehkskursii/novogodnij-kronshtadt",
+   "title": "Новогодний Кронштадт",
+   "price_from": 2290,
+   "duration": "от 5 до 5,5 часов",
+   "duration_sec": 17999,
+   "img": "https://nevatrip.ru/assets/img/e/day/novogodnij-kronshtadt.jpg",
+   "next_time": 1798374600,
+   "tags": [
+    "trip",
+    "newyear",
+    "lights",
+    "night",
+    "guide"
+   ],
+   "format": "Выезд",
+   "photo": "img/novogodnij-kronshtadt.jpg",
+   "photo_xl": "img/xl/novogodnij-kronshtadt.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
    "uri": "avtobusnye-ehkskursii/elochnyie-igrushki",
    "title": "Экскурсия на фабрику елочных игрушек в Крестцы",
    "price_from": 5950,
@@ -106,6 +156,34 @@
    "photo_xl": "img/xl/elochnyie-igrushki.jpg",
    "age_min": 0,
    "days": null
+  },
+  {
+   "uri": "avtobusnye-ehkskursii/novogodnyaya-ehkskursiya-v-zimnie-kanikuly",
+   "title": "Автобусная экскурсия «Новогодняя сказка Петербурга»",
+   "price_from": 1490,
+   "duration": "от 2 до 2,5 часов",
+   "duration_sec": 10798,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2054683877-1.jpg",
+   "next_time": 1798383600,
+   "tags": [
+    "newyear",
+    "lights",
+    "short",
+    "guide"
+   ],
+   "format": "Автобус",
+   "photo": "img/novogodnyaya-ehkskursiya-v-zimnie-kanikuly.jpg",
+   "photo_xl": "img/xl/novogodnyaya-ehkskursiya-v-zimnie-kanikuly.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "uri": "avtobusnye-ehkskursii/obzornaya-ekskursiya-i-tropa-deda-moroza",
@@ -134,27 +212,6 @@
    "format": "",
    "photo": "img/ledyanoy-drayv-po-neve-na-svp.jpg",
    "photo_xl": "img/xl/ledyanoy-drayv-po-neve-na-svp.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/novogodnij-kronshtadt",
-   "title": "Новогодний Кронштадт",
-   "price_from": 2290,
-   "duration": "от 5 до 5,5 часов",
-   "duration_sec": 17999,
-   "img": "https://nevatrip.ru/assets/img/e/day/novogodnij-kronshtadt.jpg",
-   "next_time": 1798374600,
-   "tags": [
-    "trip",
-    "newyear",
-    "lights",
-    "night",
-    "guide"
-   ],
-   "format": "Выезд",
-   "photo": "img/novogodnij-kronshtadt.jpg",
-   "photo_xl": "img/xl/novogodnij-kronshtadt.jpg",
    "age_min": 0,
    "days": null
   },
@@ -199,34 +256,6 @@
    "photo_xl": "img/xl/rozhdestvenskie-istorii.jpg",
    "age_min": 0,
    "days": null
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/novogodnyaya-ehkskursiya-v-zimnie-kanikuly",
-   "title": "Автобусная экскурсия «Новогодняя сказка Петербурга»",
-   "price_from": 1490,
-   "duration": "от 2 до 2,5 часов",
-   "duration_sec": 10798,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2054683877-1.jpg",
-   "next_time": 1798383600,
-   "tags": [
-    "newyear",
-    "lights",
-    "short",
-    "guide"
-   ],
-   "format": "Автобус",
-   "photo": "img/novogodnyaya-ehkskursiya-v-zimnie-kanikuly.jpg",
-   "photo_xl": "img/xl/novogodnyaya-ehkskursiya-v-zimnie-kanikuly.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
   },
   {
    "uri": "avtobusnye-ehkskursii/rozhdestvenskij-vyborg",
@@ -292,7 +321,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2364847881-1.jpg",
-   "next_time": 1797075000,
+   "next_time": 1797161400,
    "tags": [
     "guide",
     "history",
@@ -334,6 +363,29 @@
     0,
     3,
     6
+   ]
+  },
+  {
+   "uri": "avtobusnye-ehkskursii/ehkskursiya-v-lomonosov",
+   "title": "Экскурсия в Ораниенбаум (Ломоносов)",
+   "price_from": 3300,
+   "duration": "от 6 до 7 часов",
+   "duration_sec": 35999,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2584897311-1.jpg",
+   "next_time": 1797238800,
+   "tags": [
+    "palace",
+    "trip",
+    "history",
+    "guide"
+   ],
+   "format": "Выезд",
+   "photo": "img/ehkskursiya-v-lomonosov.jpg",
+   "photo_xl": "img/xl/ehkskursiya-v-lomonosov.jpg",
+   "age_min": 0,
+   "days": [
+    3,
+    5
    ]
   },
   {
@@ -383,29 +435,6 @@
     2,
     4,
     6
-   ]
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/ehkskursiya-v-lomonosov",
-   "title": "Экскурсия в Ораниенбаум (Ломоносов)",
-   "price_from": 3300,
-   "duration": "от 6 до 7 часов",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2584897311-1.jpg",
-   "next_time": 1797238800,
-   "tags": [
-    "palace",
-    "trip",
-    "history",
-    "guide"
-   ],
-   "format": "Выезд",
-   "photo": "img/ehkskursiya-v-lomonosov.jpg",
-   "photo_xl": "img/xl/ehkskursiya-v-lomonosov.jpg",
-   "age_min": 0,
-   "days": [
-    3,
-    5
    ]
   },
   {
@@ -633,7 +662,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1797087600,
+   "next_time": 1797174000,
    "tags": [
     "night",
     "guide"
@@ -685,7 +714,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 9000,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
-   "next_time": 1797075000,
+   "next_time": 1797161400,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
@@ -700,7 +729,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1797085800,
+   "next_time": 1797148800,
    "tags": [
     "guide",
     "short"
@@ -726,7 +755,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1797085800,
+   "next_time": 1797172200,
    "tags": [
     "mystic",
     "night",
@@ -854,6 +883,32 @@
    "days": null
   },
   {
+   "uri": "peshie-ekskursii/ekskursiya-v-kunstkameru",
+   "title": "Экскурсия в Кунсткамеру",
+   "price_from": 1550,
+   "duration": "1 час",
+   "duration_sec": 3599,
+   "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-v-kunstkameru.jpg",
+   "next_time": 1797157800,
+   "tags": [
+    "museum",
+    "indoor",
+    "short",
+    "history",
+    "guide"
+   ],
+   "format": "Пешком",
+   "photo": "img/ekskursiya-v-kunstkameru.jpg",
+   "photo_xl": "img/xl/ekskursiya-v-kunstkameru.jpg",
+   "age_min": 0,
+   "days": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
    "uri": "muzei/obzornaya-ekskursiya-po-russkomu-muzeyu",
    "title": "Обзорная экскурсия по Русскому музею",
    "price_from": 1920,
@@ -932,7 +987,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-na-kreyser-avrora-1.jpg",
-   "next_time": 1797076800,
+   "next_time": 1797148800,
    "tags": [
     "museum",
     "history",
@@ -951,13 +1006,61 @@
    ]
   },
   {
+   "uri": "peshie-ekskursii/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha",
+   "title": "Экскурсия в Бриллиантовую кладовую Эрмитажа в мини-группе",
+   "price_from": 3750,
+   "duration": "1 час 30 минут",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/4aaebd9d-ad8b-4f5c-83fb-872b0c770b44-1.jpg",
+   "next_time": 1797157800,
+   "tags": [
+    "museum",
+    "indoor",
+    "guide",
+    "short"
+   ],
+   "format": "Пешком",
+   "photo": "img/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha.jpg",
+   "photo_xl": "img/xl/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha.jpg",
+   "age_min": 0,
+   "days": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "uri": "peshie-ekskursii/ekskursiya-v-zolotuyu-kladovuyu-ermitazha",
+   "title": "Экскурсия в Золотую кладовую Эрмитажа в мини-группе",
+   "price_from": 2880,
+   "duration": "1 час 30 минут",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/peshie-ekskursii/shutterstock_109813364-1.jpg",
+   "next_time": 1797589800,
+   "tags": [
+    "museum",
+    "indoor",
+    "history",
+    "short"
+   ],
+   "format": "Пешком",
+   "photo": "img/ekskursiya-v-zolotuyu-kladovuyu-ermitazha.jpg",
+   "photo_xl": "img/xl/ekskursiya-v-zolotuyu-kladovuyu-ermitazha.jpg",
+   "age_min": 0,
+   "days": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
    "uri": "peshie-ekskursii/ekskursiya-v-osobnyak-kelha",
    "title": "Экскурсия в особняк Кельха",
    "price_from": 3500,
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/peshie-ekskursii/roskoshnaya-dvortsovaya-lestnitsa-s-posetitelyami-1.jpg",
-   "next_time": 1797334200,
+   "next_time": 1797339600,
    "tags": [
     "indoor",
     "history",
