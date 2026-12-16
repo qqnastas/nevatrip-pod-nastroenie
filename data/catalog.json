@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T12:24:33+00:00",
+ "generated": "2026-12-16T21:45:01+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -53,7 +53,7 @@
    "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
    "title": "Новогодняя экскурсия по Неве",
    "price_from": 1800,
-   "duration": "1 час",
+   "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
    "next_time": 1797937200,
@@ -285,21 +285,6 @@
    "days": null
   },
   {
-   "uri": "avtobusnye-ehkskursii/ehkskursiya-v-gatchinu-na-avtobuse",
-   "title": "Автобусная экскурсия в Гатчину с посещением дворца и парка",
-   "price_from": 2850,
-   "duration": "от 6,5 до 7 часов",
-   "duration_sec": 18001,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/gatchina-1.jpg",
-   "next_time": 1797582600,
-   "tags": [],
-   "format": "",
-   "photo": "img/ehkskursiya-v-gatchinu-na-avtobuse.jpg",
-   "photo_xl": "img/xl/ehkskursiya-v-gatchinu-na-avtobuse.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
    "uri": "avtobusnye-ehkskursii/obzornaya-avtobusnaya-ekskursiya-sankt-peterburg",
    "title": "Обзорная автобусная экскурсия по центру Санкт-Петербурга",
    "price_from": 790,
@@ -457,7 +442,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1797431400,
+   "next_time": 1797494400,
    "tags": [
     "guide",
     "short"
@@ -673,7 +658,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1797433200,
+   "next_time": 1797519600,
    "tags": [
     "night",
     "guide"
@@ -699,7 +684,7 @@
    "duration": "6 часов",
    "duration_sec": 18001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2260167989-1.jpg",
-   "next_time": 1797502500,
+   "next_time": 1797588900,
    "tags": [
     "trip",
     "history"
@@ -734,13 +719,28 @@
    "days": null
   },
   {
+   "uri": "avtobusnye-ehkskursii/ehkskursiya-v-gatchinu-na-avtobuse",
+   "title": "Автобусная экскурсия в Гатчину с посещением дворца и парка",
+   "price_from": 2850,
+   "duration": "от 6,5 до 7 часов",
+   "duration_sec": 18001,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/gatchina-1.jpg",
+   "next_time": 1797582600,
+   "tags": [],
+   "format": "",
+   "photo": "img/ehkskursiya-v-gatchinu-na-avtobuse.jpg",
+   "photo_xl": "img/xl/ehkskursiya-v-gatchinu-na-avtobuse.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
    "uri": "avtobusnye-ehkskursii/misticheskij-peterburg-ekskursiya",
    "title": "Экскурсия на автобусе «Мистический Петербург — мифы и легенды»",
    "price_from": 790,
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1797431400,
+   "next_time": 1797517800,
    "tags": [
     "mystic",
     "night",
@@ -960,6 +960,31 @@
    "photo_xl": "img/xl/ekskursiya-v-yusupovskiy-dvorets.jpg",
    "age_min": 0,
    "days": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "uri": "peshie-ekskursii/ekskursiya-na-kreyser-avrora",
+   "title": "Экскурсия на крейсер «Аврора» без очереди",
+   "price_from": 1980,
+   "duration": "1 час",
+   "duration_sec": 3599,
+   "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-na-kreyser-avrora-1.jpg",
+   "next_time": 1797667200,
+   "tags": [
+    "museum",
+    "history",
+    "guide",
+    "short"
+   ],
+   "format": "Пешком",
+   "photo": "img/ekskursiya-na-kreyser-avrora.jpg",
+   "photo_xl": "img/xl/ekskursiya-na-kreyser-avrora.jpg",
+   "age_min": 0,
+   "days": [
+    2,
     4,
     5,
     6
