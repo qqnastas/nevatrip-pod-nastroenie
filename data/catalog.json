@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:07:03+00:00",
+ "generated": "2026-12-16T01:11:30+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -291,7 +291,7 @@
    "duration": "от 6,5 до 7 часов",
    "duration_sec": 18001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/gatchina-1.jpg",
-   "next_time": 1797323400,
+   "next_time": 1797582600,
    "tags": [],
    "format": "",
    "photo": "img/ehkskursiya-v-gatchinu-na-avtobuse.jpg",
@@ -306,7 +306,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2364847881-1.jpg",
-   "next_time": 1797334200,
+   "next_time": 1797420600,
    "tags": [
     "guide",
     "history",
@@ -323,30 +323,6 @@
     3,
     4,
     5,
-    6
-   ]
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-v-strelnu",
-   "title": "Экскурсия в Стрельну с посещением Константиновского дворца",
-   "price_from": 2590,
-   "duration": "5 часов",
-   "duration_sec": 17999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2568589631-1.jpg",
-   "next_time": 1797500700,
-   "tags": [
-    "palace",
-    "trip",
-    "history",
-    "guide"
-   ],
-   "format": "Выезд",
-   "photo": "img/avtobusnaya-ehkskursiya-v-strelnu.jpg",
-   "photo_xl": "img/xl/avtobusnaya-ehkskursiya-v-strelnu.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    3,
     6
    ]
   },
@@ -374,13 +350,37 @@
    ]
   },
   {
+   "uri": "avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-v-strelnu",
+   "title": "Экскурсия в Стрельну с посещением Константиновского дворца",
+   "price_from": 2590,
+   "duration": "5 часов",
+   "duration_sec": 17999,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2568589631-1.jpg",
+   "next_time": 1797500700,
+   "tags": [
+    "palace",
+    "trip",
+    "history",
+    "guide"
+   ],
+   "format": "Выезд",
+   "photo": "img/avtobusnaya-ehkskursiya-v-strelnu.jpg",
+   "photo_xl": "img/xl/avtobusnaya-ehkskursiya-v-strelnu.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    3,
+    6
+   ]
+  },
+  {
    "uri": "day/obzornaya-ekskursiya-po-peterburgu",
    "title": "Обзорная экскурсия «Первое свидание с Петербургом»",
    "price_from": 590,
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1797327000,
+   "next_time": 1797413400,
    "tags": [
     "guide",
     "short"
@@ -406,7 +406,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
-   "next_time": 1797327000,
+   "next_time": 1797413400,
    "tags": [
     "guide",
     "museum",
@@ -433,7 +433,7 @@
    "duration": "11 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2621995737-1.jpg",
-   "next_time": 1797313500,
+   "next_time": 1797486300,
    "tags": [
     "trip",
     "history",
@@ -457,7 +457,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1797321600,
+   "next_time": 1797408000,
    "tags": [
     "guide",
     "short"
@@ -477,13 +477,36 @@
    ]
   },
   {
+   "uri": "avtobusnye-ehkskursii/avtobusnaya-ekskursiya-v-pushkin",
+   "title": "Автобусная экскурсия в Пушкин с посещением Янтарной комнаты",
+   "price_from": 3850,
+   "duration": "от 5 до 5,5 часов",
+   "duration_sec": 35999,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2567485577-1.jpg",
+   "next_time": 1797411600,
+   "tags": [
+    "palace",
+    "trip",
+    "history"
+   ],
+   "format": "Выезд",
+   "photo": "img/avtobusnaya-ekskursiya-v-pushkin.jpg",
+   "photo_xl": "img/xl/avtobusnaya-ekskursiya-v-pushkin.jpg",
+   "age_min": 0,
+   "days": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
    "uri": "avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-dvorcy-romanovyh",
    "title": "Автобусная экскурсия «Дворцы Петербургской знати»",
    "price_from": 2590,
    "duration": "от 3,5 до 4 часов",
    "duration_sec": 17999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1498702052-1.jpg",
-   "next_time": 1797328800,
+   "next_time": 1797674400,
    "tags": [
     "palace",
     "history",
@@ -551,7 +574,7 @@
    "duration": "от 5 до 5,5 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2539786965-1.jpg",
-   "next_time": 1797321600,
+   "next_time": 1797494400,
    "tags": [
     "palace",
     "trip",
@@ -596,7 +619,7 @@
    "duration": "от 3 до 3,5 часов",
    "duration_sec": 10800,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "next_time": 1797321600,
+   "next_time": 1797408000,
    "tags": [
     "guide",
     "history"
@@ -622,7 +645,7 @@
    "duration": " 6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1277641705-1.jpg",
-   "next_time": 1797319800,
+   "next_time": 1797406200,
    "tags": [
     "palace",
     "trip",
@@ -650,7 +673,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1797346800,
+   "next_time": 1797433200,
    "tags": [
     "night",
     "guide"
@@ -676,7 +699,7 @@
    "duration": "6 часов",
    "duration_sec": 18001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2260167989-1.jpg",
-   "next_time": 1797329700,
+   "next_time": 1797416100,
    "tags": [
     "trip",
     "history"
@@ -702,7 +725,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 9000,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
-   "next_time": 1797334200,
+   "next_time": 1797420600,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
@@ -711,36 +734,13 @@
    "days": null
   },
   {
-   "uri": "avtobusnye-ehkskursii/avtobusnaya-ekskursiya-v-pushkin",
-   "title": "Автобусная экскурсия в Пушкин с посещением Янтарной комнаты",
-   "price_from": 3850,
-   "duration": "от 5 до 5,5 часов",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2567485577-1.jpg",
-   "next_time": 1797411600,
-   "tags": [
-    "palace",
-    "trip",
-    "history"
-   ],
-   "format": "Выезд",
-   "photo": "img/avtobusnaya-ekskursiya-v-pushkin.jpg",
-   "photo_xl": "img/xl/avtobusnaya-ekskursiya-v-pushkin.jpg",
-   "age_min": 0,
-   "days": [
-    2,
-    4,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/misticheskij-peterburg-ekskursiya",
    "title": "Экскурсия на автобусе «Мистический Петербург — мифы и легенды»",
    "price_from": 790,
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1797345000,
+   "next_time": 1797431400,
    "tags": [
     "mystic",
     "night",
@@ -768,7 +768,7 @@
    "duration": "6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2733432683-1.jpg",
-   "next_time": 1797323400,
+   "next_time": 1797496200,
    "tags": [
     "palace",
     "trip",
@@ -874,7 +874,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-v-kunstkameru.jpg",
-   "next_time": 1797330600,
+   "next_time": 1797589800,
    "tags": [
     "museum",
     "indoor",
@@ -1021,7 +1021,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/peshie-ekskursii/shutterstock_109813364-1.jpg",
-   "next_time": 1797589800,
+   "next_time": 1797762600,
    "tags": [
     "museum",
     "indoor",
@@ -1045,7 +1045,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/peshie-ekskursii/roskoshnaya-dvortsovaya-lestnitsa-s-posetitelyami-1.jpg",
-   "next_time": 1797334200,
+   "next_time": 1798016400,
    "tags": [
     "indoor",
     "history",
