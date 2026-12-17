@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T02:25:29+00:00",
+ "generated": "2026-12-17T09:49:35+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -121,7 +121,7 @@
    "duration": "13 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/day/elochnyie-igrushki.jpg",
-   "next_time": 1797481800,
+   "next_time": 1797654600,
    "tags": [
     "masterclass",
     "trip",
@@ -318,7 +318,7 @@
    "duration": "от 6 до 7 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2584897311-1.jpg",
-   "next_time": 1797498000,
+   "next_time": 1797584400,
    "tags": [
     "palace",
     "trip",
@@ -335,66 +335,13 @@
    ]
   },
   {
-   "uri": "day/obzornaya-ekskursiya-po-peterburgu",
-   "title": "Обзорная экскурсия «Первое свидание с Петербургом»",
-   "price_from": 590,
-   "duration": "1 час 30 минут",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1797499800,
-   "tags": [
-    "guide",
-    "short"
-   ],
-   "format": "Автобус",
-   "photo": "img/obzornaya-ekskursiya-po-peterburgu.jpg",
-   "photo_xl": "img/xl/obzornaya-ekskursiya-po-peterburgu.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi",
-   "title": "Обзорная экскурсия по Петербургу с посещением Эрмитажа",
-   "price_from": 2050,
-   "duration": "от 2,5 до 3 часов",
-   "duration_sec": 10798,
-   "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
-   "next_time": 1797499800,
-   "tags": [
-    "guide",
-    "museum",
-    "palace",
-    "indoor"
-   ],
-   "format": "Автобус",
-   "photo": "img/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
-   "photo_xl": "img/xl/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
-   "age_min": 0,
-   "days": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/peterburg-ekskursii-vyborg",
    "title": "Автобусная экскурсия в Выборг на 1 день",
    "price_from": 3390,
    "duration": "11 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2621995737-1.jpg",
-   "next_time": 1797486300,
+   "next_time": 1797572700,
    "tags": [
     "trip",
     "history",
@@ -418,7 +365,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1797494400,
+   "next_time": 1797517800,
    "tags": [
     "guide",
     "short"
@@ -535,7 +482,7 @@
    "duration": "от 5 до 5,5 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2539786965-1.jpg",
-   "next_time": 1797494400,
+   "next_time": 1797926400,
    "tags": [
     "palace",
     "trip",
@@ -580,7 +527,7 @@
    "duration": "от 3 до 3,5 часов",
    "duration_sec": 10800,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "next_time": 1797494400,
+   "next_time": 1797580800,
    "tags": [
     "guide",
     "history"
@@ -606,7 +553,7 @@
    "duration": " 6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1277641705-1.jpg",
-   "next_time": 1797492600,
+   "next_time": 1797579000,
    "tags": [
     "palace",
     "trip",
@@ -744,7 +691,7 @@
    "duration": "6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2733432683-1.jpg",
-   "next_time": 1797496200,
+   "next_time": 1797669000,
    "tags": [
     "palace",
     "trip",
@@ -898,7 +845,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/day/posledniy-put-aleksandra-ii-1.jpg",
-   "next_time": 1797669000,
+   "next_time": 1798273800,
    "tags": [
     "history",
     "guide"
