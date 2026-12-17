@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:45:01+00:00",
+ "generated": "2026-12-17T02:25:29+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -79,6 +79,21 @@
    ]
   },
   {
+   "uri": "day/detskaya-novogodnyaya-elka",
+   "title": "Детская новогодняя елка",
+   "price_from": 1790,
+   "duration": "2 часа (спектакль 50 мин.)",
+   "duration_sec": null,
+   "img": "https://nevatrip.ru/assets/img/e/day/16-1.jpg",
+   "next_time": 1799055000,
+   "tags": [],
+   "format": "",
+   "photo": "img/detskaya-novogodnyaya-elka.jpg",
+   "photo_xl": "img/xl/detskaya-novogodnyaya-elka.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
    "title": "Волшебная встреча Нового года 2027",
    "price_from": 5200,
@@ -96,21 +111,6 @@
    "format": "Автобус",
    "photo": "img/ehkskursiya-v-novogodnyuyu-noch.jpg",
    "photo_xl": "img/xl/ehkskursiya-v-novogodnyuyu-noch.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
-   "uri": "day/detskaya-novogodnyaya-elka",
-   "title": "Детская новогодняя елка",
-   "price_from": 1790,
-   "duration": "2 часа (спектакль 50 мин.)",
-   "duration_sec": null,
-   "img": "https://nevatrip.ru/assets/img/e/day/16-1.jpg",
-   "next_time": 1799055000,
-   "tags": [],
-   "format": "",
-   "photo": "img/detskaya-novogodnyaya-elka.jpg",
-   "photo_xl": "img/xl/detskaya-novogodnyaya-elka.jpg",
    "age_min": 0,
    "days": null
   },
@@ -332,30 +332,6 @@
    "days": [
     3,
     5
-   ]
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-v-strelnu",
-   "title": "Экскурсия в Стрельну с посещением Константиновского дворца",
-   "price_from": 2590,
-   "duration": "5 часов",
-   "duration_sec": 17999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2568589631-1.jpg",
-   "next_time": 1797500700,
-   "tags": [
-    "palace",
-    "trip",
-    "history",
-    "guide"
-   ],
-   "format": "Выезд",
-   "photo": "img/avtobusnaya-ehkskursiya-v-strelnu.jpg",
-   "photo_xl": "img/xl/avtobusnaya-ehkskursiya-v-strelnu.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    3,
-    6
    ]
   },
   {
