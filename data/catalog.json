@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:52:49+00:00",
+ "generated": "2026-12-18T18:55:12+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -440,7 +440,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1797606000,
+   "next_time": 1797692400,
    "tags": [
     "night",
     "guide"
@@ -552,7 +552,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1797604200,
+   "next_time": 1797667200,
    "tags": [
     "guide",
     "short"
@@ -755,7 +755,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1797604200,
+   "next_time": 1797690600,
    "tags": [
     "mystic",
     "night",
@@ -783,7 +783,7 @@
    "duration": "10 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2733139345-3.jpg",
-   "next_time": 1797660000,
+   "next_time": 1798264800,
    "tags": [
     "trip",
     "history",
@@ -852,7 +852,7 @@
    "duration": "от 12 до 13 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2688176861-1.jpg",
-   "next_time": 1797656400,
+   "next_time": 1797915600,
    "tags": [
     "trip",
     "history",
