@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:10:50+00:00",
+ "generated": "2026-12-19T18:26:08+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -440,7 +440,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1797692400,
+   "next_time": 1797778800,
    "tags": [
     "night",
     "guide"
@@ -552,7 +552,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1797690600,
+   "next_time": 1797753600,
    "tags": [
     "guide",
     "short"
@@ -717,7 +717,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1797690600,
+   "next_time": 1797777000,
    "tags": [
     "mystic",
     "night",
@@ -960,6 +960,31 @@
    "photo_xl": "img/xl/ekskursiya-v-yusupovskiy-dvorets.jpg",
    "age_min": 0,
    "days": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "uri": "peshie-ekskursii/ekskursiya-na-kreyser-avrora",
+   "title": "Экскурсия на крейсер «Аврора» без очереди",
+   "price_from": 1980,
+   "duration": "1 час",
+   "duration_sec": 3599,
+   "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-na-kreyser-avrora-1.jpg",
+   "next_time": 1797753600,
+   "tags": [
+    "museum",
+    "history",
+    "guide",
+    "short"
+   ],
+   "format": "Пешком",
+   "photo": "img/ekskursiya-na-kreyser-avrora.jpg",
+   "photo_xl": "img/xl/ekskursiya-na-kreyser-avrora.jpg",
+   "age_min": 0,
+   "days": [
+    2,
     4,
     5,
     6
