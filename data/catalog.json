@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:54:53+00:00",
+ "generated": "2026-12-19T14:10:50+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -291,7 +291,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 9000,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
-   "next_time": 1797679800,
+   "next_time": 1797766200,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
@@ -306,7 +306,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2364847881-1.jpg",
-   "next_time": 1797679800,
+   "next_time": 1797766200,
    "tags": [
     "guide",
     "history",
@@ -333,7 +333,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1797672600,
+   "next_time": 1797759000,
    "tags": [
     "guide",
     "short"
@@ -359,7 +359,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
-   "next_time": 1797672600,
+   "next_time": 1797759000,
    "tags": [
     "guide",
     "museum",
@@ -481,7 +481,7 @@
    "duration": "от 6 до 7 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2584897311-1.jpg",
-   "next_time": 1797670800,
+   "next_time": 1797843600,
    "tags": [
     "palace",
     "trip",
@@ -552,7 +552,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1797667200,
+   "next_time": 1797690600,
    "tags": [
     "guide",
     "short"
@@ -578,7 +578,7 @@
    "duration": "от 3,5 до 4 часов",
    "duration_sec": 17999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1498702052-1.jpg",
-   "next_time": 1797674400,
+   "next_time": 1797933600,
    "tags": [
     "palace",
     "history",
@@ -806,7 +806,7 @@
    "duration": "6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2733432683-1.jpg",
-   "next_time": 1797669000,
+   "next_time": 1797928200,
    "tags": [
     "palace",
     "trip",
@@ -874,7 +874,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-v-kunstkameru.jpg",
-   "next_time": 1797676200,
+   "next_time": 1797762600,
    "tags": [
     "museum",
     "indoor",
@@ -947,7 +947,7 @@
    "duration": "2 часа",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/17ee48cc-b590-45a2-8e81-c7c372bd81bf-1.jpg",
-   "next_time": 1797676200,
+   "next_time": 1797759000,
    "tags": [
     "palace",
     "indoor",
@@ -966,38 +966,13 @@
    ]
   },
   {
-   "uri": "peshie-ekskursii/ekskursiya-na-kreyser-avrora",
-   "title": "Экскурсия на крейсер «Аврора» без очереди",
-   "price_from": 1980,
-   "duration": "1 час",
-   "duration_sec": 3599,
-   "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-na-kreyser-avrora-1.jpg",
-   "next_time": 1797667200,
-   "tags": [
-    "museum",
-    "history",
-    "guide",
-    "short"
-   ],
-   "format": "Пешком",
-   "photo": "img/ekskursiya-na-kreyser-avrora.jpg",
-   "photo_xl": "img/xl/ekskursiya-na-kreyser-avrora.jpg",
-   "age_min": 0,
-   "days": [
-    2,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "peshie-ekskursii/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha",
    "title": "Экскурсия в Бриллиантовую кладовую Эрмитажа в мини-группе",
    "price_from": 3750,
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/4aaebd9d-ad8b-4f5c-83fb-872b0c770b44-1.jpg",
-   "next_time": 1797676200,
+   "next_time": 1797762600,
    "tags": [
     "museum",
     "indoor",
