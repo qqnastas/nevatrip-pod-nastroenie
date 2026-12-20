@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:19:34+00:00",
+ "generated": "2026-12-20T13:19:27+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -291,7 +291,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 9000,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
-   "next_time": 1797766200,
+   "next_time": 1797939000,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
@@ -306,7 +306,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2364847881-1.jpg",
-   "next_time": 1797766200,
+   "next_time": 1797939000,
    "tags": [
     "guide",
     "history",
@@ -333,7 +333,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1797759000,
+   "next_time": 1797931800,
    "tags": [
     "guide",
     "short"
@@ -359,7 +359,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
-   "next_time": 1797759000,
+   "next_time": 1797931800,
    "tags": [
     "guide",
     "museum",
@@ -386,7 +386,7 @@
    "duration": "от 3 до 3,5 часов",
    "duration_sec": 10800,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "next_time": 1797753600,
+   "next_time": 1797840000,
    "tags": [
     "guide",
     "history"
@@ -412,7 +412,7 @@
    "duration": " 6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1277641705-1.jpg",
-   "next_time": 1797751800,
+   "next_time": 1797838200,
    "tags": [
     "palace",
     "trip",
@@ -504,7 +504,7 @@
    "duration": "5 часов",
    "duration_sec": 17999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2568589631-1.jpg",
-   "next_time": 1797759900,
+   "next_time": 1797846300,
    "tags": [
     "palace",
     "trip",
@@ -574,7 +574,7 @@
    "duration": "6 часов 30 минут",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2735742367-1.jpg",
-   "next_time": 1797754500,
+   "next_time": 1798359300,
    "tags": [
     "palace",
     "trip",
@@ -665,7 +665,7 @@
    "duration": "6 часов",
    "duration_sec": 18001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2260167989-1.jpg",
-   "next_time": 1797761700,
+   "next_time": 1797848100,
    "tags": [
     "trip",
     "history"
@@ -719,7 +719,7 @@
    "duration": "6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2590469661-1.jpg",
-   "next_time": 1797757200,
+   "next_time": 1798016400,
    "tags": [],
    "format": "",
    "photo": "img/ekskursiya-v-kronshtadt.jpg",
@@ -734,7 +734,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1797753600,
+   "next_time": 1797777000,
    "tags": [
     "guide",
     "short"
@@ -760,7 +760,7 @@
    "duration": "от 5 до 5,5 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2567485577-1.jpg",
-   "next_time": 1797757200,
+   "next_time": 1798016400,
    "tags": [
     "palace",
     "trip",
@@ -874,7 +874,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-v-kunstkameru.jpg",
-   "next_time": 1797762600,
+   "next_time": 1797935400,
    "tags": [
     "museum",
     "indoor",
@@ -947,7 +947,7 @@
    "duration": "2 часа",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/17ee48cc-b590-45a2-8e81-c7c372bd81bf-1.jpg",
-   "next_time": 1797759000,
+   "next_time": 1797845400,
    "tags": [
     "palace",
     "indoor",
@@ -972,7 +972,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-na-kreyser-avrora-1.jpg",
-   "next_time": 1797753600,
+   "next_time": 1798012800,
    "tags": [
     "museum",
     "history",
@@ -997,7 +997,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/4aaebd9d-ad8b-4f5c-83fb-872b0c770b44-1.jpg",
-   "next_time": 1797762600,
+   "next_time": 1798194600,
    "tags": [
     "museum",
     "indoor",
@@ -1021,7 +1021,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/peshie-ekskursii/shutterstock_109813364-1.jpg",
-   "next_time": 1797762600,
+   "next_time": 1798194600,
    "tags": [
     "museum",
     "indoor",
