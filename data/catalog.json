@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T02:04:06+00:00",
+ "generated": "2026-12-21T08:54:05+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -386,7 +386,7 @@
    "duration": "от 3 до 3,5 часов",
    "duration_sec": 10800,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "next_time": 1797840000,
+   "next_time": 1797926400,
    "tags": [
     "guide",
     "history"
@@ -412,7 +412,7 @@
    "duration": " 6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1277641705-1.jpg",
-   "next_time": 1797838200,
+   "next_time": 1797924600,
    "tags": [
     "palace",
     "trip",
@@ -706,7 +706,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1797840000,
+   "next_time": 1797863400,
    "tags": [
     "guide",
     "short"
