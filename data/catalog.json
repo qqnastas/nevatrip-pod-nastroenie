@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:22:30+00:00",
+ "generated": "2026-12-21T02:04:06+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -98,21 +98,6 @@
     5,
     6
    ]
-  },
-  {
-   "uri": "day/detskaya-novogodnyaya-elka",
-   "title": "Детская новогодняя елка",
-   "price_from": 1790,
-   "duration": "2 часа (спектакль 50 мин.)",
-   "duration_sec": null,
-   "img": "https://nevatrip.ru/assets/img/e/day/16-1.jpg",
-   "next_time": 1799055000,
-   "tags": [],
-   "format": "",
-   "photo": "img/detskaya-novogodnyaya-elka.jpg",
-   "photo_xl": "img/xl/detskaya-novogodnyaya-elka.jpg",
-   "age_min": 0,
-   "days": null
   },
   {
    "uri": "avtobusnye-ehkskursii/elochnyie-igrushki",
@@ -265,6 +250,21 @@
    "days": null
   },
   {
+   "uri": "day/detskaya-novogodnyaya-elka",
+   "title": "Детская новогодняя елка",
+   "price_from": 1790,
+   "duration": "2 часа (спектакль 50 мин.)",
+   "duration_sec": null,
+   "img": "https://nevatrip.ru/assets/img/e/day/16-1.jpg",
+   "next_time": 1799055000,
+   "tags": [],
+   "format": "",
+   "photo": "img/detskaya-novogodnyaya-elka.jpg",
+   "photo_xl": "img/xl/detskaya-novogodnyaya-elka.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
    "uri": "day/katolicheskoe-rozhdestvo-v-peterburge",
    "title": "Католическое рождество в Петербурге — специальный рейс 24 декабря 2026",
    "price_from": 1890,
@@ -327,32 +327,6 @@
    ]
   },
   {
-   "uri": "day/obzornaya-ekskursiya-po-peterburgu",
-   "title": "Обзорная экскурсия «Первое свидание с Петербургом»",
-   "price_from": 590,
-   "duration": "1 час 30 минут",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1797931800,
-   "tags": [
-    "guide",
-    "short"
-   ],
-   "format": "Автобус",
-   "photo": "img/obzornaya-ekskursiya-po-peterburgu.jpg",
-   "photo_xl": "img/xl/obzornaya-ekskursiya-po-peterburgu.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi",
    "title": "Обзорная экскурсия по Петербургу с посещением Эрмитажа",
    "price_from": 2050,
@@ -371,6 +345,32 @@
    "photo_xl": "img/xl/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
    "age_min": 0,
    "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "uri": "day/obzornaya-ekskursiya-po-peterburgu",
+   "title": "Обзорная экскурсия «Первое свидание с Петербургом»",
+   "price_from": 590,
+   "duration": "1 час 30 минут",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
+   "next_time": 1797931800,
+   "tags": [
+    "guide",
+    "short"
+   ],
+   "format": "Автобус",
+   "photo": "img/obzornaya-ekskursiya-po-peterburgu.jpg",
+   "photo_xl": "img/xl/obzornaya-ekskursiya-po-peterburgu.jpg",
+   "age_min": 0,
+   "days": [
+    0,
     1,
     2,
     3,
@@ -685,34 +685,6 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/misticheskij-peterburg-ekskursiya",
-   "title": "Экскурсия на автобусе «Мистический Петербург — мифы и легенды»",
-   "price_from": 790,
-   "duration": "от 2 до 2,5 часов",
-   "duration_sec": 10798,
-   "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1797863400,
-   "tags": [
-    "mystic",
-    "night",
-    "guide",
-    "history"
-   ],
-   "format": "Автобус",
-   "photo": "img/misticheskij-peterburg-ekskursiya.jpg",
-   "photo_xl": "img/xl/misticheskij-peterburg-ekskursiya.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/ekskursiya-v-kronshtadt",
    "title": "Экскурсия в Кронштадт с водной прогулкой по фортам",
    "price_from": 2490,
@@ -742,6 +714,34 @@
    "format": "Автобус",
    "photo": "img/obzornaya-ehkskursiiya-po-peterburgu.jpg",
    "photo_xl": "img/xl/obzornaya-ehkskursiiya-po-peterburgu.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "uri": "avtobusnye-ehkskursii/misticheskij-peterburg-ekskursiya",
+   "title": "Экскурсия на автобусе «Мистический Петербург — мифы и легенды»",
+   "price_from": 790,
+   "duration": "от 2 до 2,5 часов",
+   "duration_sec": 10798,
+   "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
+   "next_time": 1797863400,
+   "tags": [
+    "mystic",
+    "night",
+    "guide",
+    "history"
+   ],
+   "format": "Автобус",
+   "photo": "img/misticheskij-peterburg-ekskursiya.jpg",
+   "photo_xl": "img/xl/misticheskij-peterburg-ekskursiya.jpg",
    "age_min": 0,
    "days": [
     0,

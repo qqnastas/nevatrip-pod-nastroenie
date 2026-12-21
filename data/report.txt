@@ -2,8 +2,8 @@
 
 Активные без тегов (не участвуют в подборе):
   day/novogodnyaya-noch-v-peterburge-s-furshetom
-  day/detskaya-novogodnyaya-elka
   avtobusnye-ehkskursii/obzornaya-ekskursiya-i-tropa-deda-moroza
+  day/detskaya-novogodnyaya-elka
   avtobusnye-ehkskursii/obzornaya-ekskursiya-marchellis
   avtobusnye-ehkskursii/ehkskursiya-v-gatchinu-na-avtobuse
   avtobusnye-ehkskursii/ekskursiya-v-kronshtadt
