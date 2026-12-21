@@ -1,9 +1,10 @@
-Активных: 46, пропущено: 9. Теги из: Google-таблица
+Активных: 47, пропущено: 8. Теги из: Google-таблица
 
 Активные без тегов (не участвуют в подборе):
-  day/novogodnyaya-noch-v-peterburge-s-furshetom
+  day/novogodnyaya-noch-v-peterburge-s-shampanskim
   avtobusnye-ehkskursii/obzornaya-ekskursiya-i-tropa-deda-moroza
   day/detskaya-novogodnyaya-elka
+  day/zimniy-peterburg-s-vody
   avtobusnye-ehkskursii/obzornaya-ekskursiya-marchellis
   avtobusnye-ehkskursii/ehkskursiya-v-gatchinu-na-avtobuse
   avtobusnye-ehkskursii/ekskursiya-v-kronshtadt

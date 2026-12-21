@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:54:05+00:00",
+ "generated": "2026-12-21T18:57:44+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -8,7 +8,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "next_time": 1797951600,
+   "next_time": 1798304400,
    "tags": [
     "food",
     "newyear",
@@ -35,21 +35,6 @@
    ]
   },
   {
-   "uri": "day/novogodnyaya-noch-v-peterburge-s-furshetom",
-   "title": "Новогодняя ночь 2027 в Петербурге — автобусная экскурсия с фуршетом",
-   "price_from": 6000,
-   "duration": "от 4,5 до 5 часов",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/novyj-god-v-peterburge/avtobusnaya-ekskursiya-pod-novyj-god.jpg",
-   "next_time": 1798740000,
-   "tags": [],
-   "format": "",
-   "photo": "img/novogodnyaya-noch-v-peterburge-s-furshetom.jpg",
-   "photo_xl": "img/xl/novogodnyaya-noch-v-peterburge-s-furshetom.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
    "title": "Волшебная встреча Нового года 2027",
    "price_from": 5200,
@@ -71,13 +56,28 @@
    "days": null
   },
   {
+   "uri": "day/novogodnyaya-noch-v-peterburge-s-shampanskim",
+   "title": "Новогодняя ночь 2027 в Петербурге — автобусная экскурсия с шампанским",
+   "price_from": 6000,
+   "duration": "от 4,5 до 5 часов",
+   "duration_sec": 35999,
+   "img": "https://nevatrip.ru/assets/img/e/novyj-god-v-peterburge/avtobusnaya-ekskursiya-pod-novyj-god.jpg",
+   "next_time": 1798740000,
+   "tags": [],
+   "format": "",
+   "photo": "img/novogodnyaya-noch-v-peterburge-s-shampanskim.jpg",
+   "photo_xl": "img/xl/novogodnyaya-noch-v-peterburge-s-shampanskim.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
    "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
    "title": "Новогодняя экскурсия по Неве",
    "price_from": 1800,
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "next_time": 1797937200,
+   "next_time": 1798110000,
    "tags": [
     "newyear",
     "water",
@@ -220,7 +220,7 @@
    "duration": "2 часа",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/image.jpg",
-   "next_time": 1797852600,
+   "next_time": 1797939000,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
@@ -281,6 +281,21 @@
    "format": "Автобус",
    "photo": "img/katolicheskoe-rozhdestvo-v-peterburge.jpg",
    "photo_xl": "img/xl/katolicheskoe-rozhdestvo-v-peterburge.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
+   "uri": "day/zimniy-peterburg-s-vody",
+   "title": "Экскурсия на катере с воздушной подушкой «Зимний Петербург с воды»",
+   "price_from": 2490,
+   "duration": "от 40 минут до 1 часа",
+   "duration_sec": 3599,
+   "img": "https://nevatrip.ru/assets/img/e/day/zimniy-peterburg-s-vody.jpg",
+   "next_time": 1799654400,
+   "tags": [],
+   "format": "",
+   "photo": "img/zimniy-peterburg-s-vody.jpg",
+   "photo_xl": "img/xl/zimniy-peterburg-s-vody.jpg",
    "age_min": 0,
    "days": null
   },
@@ -440,7 +455,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1797865200,
+   "next_time": 1797951600,
    "tags": [
     "night",
     "guide"
@@ -481,7 +496,7 @@
    "duration": "от 6 до 7 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2584897311-1.jpg",
-   "next_time": 1797843600,
+   "next_time": 1798102800,
    "tags": [
     "palace",
     "trip",
@@ -504,7 +519,7 @@
    "duration": "5 часов",
    "duration_sec": 17999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2568589631-1.jpg",
-   "next_time": 1797846300,
+   "next_time": 1798105500,
    "tags": [
     "palace",
     "trip",
@@ -706,7 +721,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1797863400,
+   "next_time": 1797926400,
    "tags": [
     "guide",
     "short"
@@ -732,7 +747,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1797863400,
+   "next_time": 1797949800,
    "tags": [
     "mystic",
     "night",
@@ -852,7 +867,7 @@
    "duration": "от 12 до 13 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2688176861-1.jpg",
-   "next_time": 1797915600,
+   "next_time": 1798261200,
    "tags": [
     "trip",
     "history",
@@ -874,7 +889,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-v-kunstkameru.jpg",
-   "next_time": 1797935400,
+   "next_time": 1798194600,
    "tags": [
     "museum",
     "indoor",
@@ -947,7 +962,7 @@
    "duration": "2 часа",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/17ee48cc-b590-45a2-8e81-c7c372bd81bf-1.jpg",
-   "next_time": 1797845400,
+   "next_time": 1798201800,
    "tags": [
     "palace",
     "indoor",
