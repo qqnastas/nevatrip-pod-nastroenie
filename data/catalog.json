@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:25:26+00:00",
+ "generated": "2026-12-22T08:53:50+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -8,7 +8,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "next_time": 1798304400,
+   "next_time": 1798124400,
    "tags": [
     "food",
     "newyear",
@@ -348,7 +348,7 @@
    "duration": "от 3 до 3,5 часов",
    "duration_sec": 10800,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "next_time": 1797926400,
+   "next_time": 1798012800,
    "tags": [
     "guide",
     "history"
@@ -374,7 +374,7 @@
    "duration": " 6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1277641705-1.jpg",
-   "next_time": 1797924600,
+   "next_time": 1798011000,
    "tags": [
     "palace",
     "trip",
@@ -428,7 +428,7 @@
    "duration": "от 6,5 до 7 часов",
    "duration_sec": 18001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/gatchina-1.jpg",
-   "next_time": 1797928200,
+   "next_time": 1798187400,
    "tags": [],
    "format": "",
    "photo": "img/ehkskursiya-v-gatchinu-na-avtobuse.jpg",
@@ -611,7 +611,7 @@
    "duration": "от 5 до 5,5 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2539786965-1.jpg",
-   "next_time": 1797926400,
+   "next_time": 1798099200,
    "tags": [
     "palace",
     "trip",
@@ -682,7 +682,7 @@
    "duration": "11 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2621995737-1.jpg",
-   "next_time": 1797918300,
+   "next_time": 1798091100,
    "tags": [
     "trip",
     "history",
@@ -749,7 +749,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1797926400,
+   "next_time": 1797949800,
    "tags": [
     "guide",
     "short"
@@ -811,31 +811,6 @@
    "age_min": 0,
    "days": [
     2,
-    5
-   ]
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/ekskursiya-v-petergof",
-   "title": "Автобусная экскурсия в Петергоф с посещением Большого дворца и парка",
-   "price_from": 4750,
-   "duration": "6 часов",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2733432683-1.jpg",
-   "next_time": 1797928200,
-   "tags": [
-    "palace",
-    "trip",
-    "history",
-    "guide",
-    "museum"
-   ],
-   "format": "Выезд",
-   "photo": "img/ekskursiya-v-petergof.jpg",
-   "photo_xl": "img/xl/ekskursiya-v-petergof.jpg",
-   "age_min": 0,
-   "days": [
-    1,
-    3,
     5
    ]
   },
@@ -1036,7 +1011,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/peshie-ekskursii/shutterstock_109813364-1.jpg",
-   "next_time": 1798194600,
+   "next_time": 1798281000,
    "tags": [
     "museum",
     "indoor",
