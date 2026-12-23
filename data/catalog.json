@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:17:20+00:00",
+ "generated": "2026-12-23T21:59:14+00:00",
  "items": [
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
@@ -261,26 +261,6 @@
    "format": "",
    "photo": "img/detskaya-novogodnyaya-elka.jpg",
    "photo_xl": "img/xl/detskaya-novogodnyaya-elka.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
-   "uri": "day/katolicheskoe-rozhdestvo-v-peterburge",
-   "title": "Католическое рождество в Петербурге — специальный рейс 24 декабря 2026",
-   "price_from": 1890,
-   "duration": "3 часа",
-   "duration_sec": 10798,
-   "img": "https://nevatrip.ru/assets/img/e/day/katolicheskoe-rozhdestvo-v-peterburge.jpg",
-   "next_time": 1798128000,
-   "tags": [
-    "newyear",
-    "festive",
-    "history",
-    "guide"
-   ],
-   "format": "Автобус",
-   "photo": "img/katolicheskoe-rozhdestvo-v-peterburge.jpg",
-   "photo_xl": "img/xl/katolicheskoe-rozhdestvo-v-peterburge.jpg",
    "age_min": 0,
    "days": null
   },
