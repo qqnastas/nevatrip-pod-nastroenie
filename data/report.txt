@@ -1,4 +1,4 @@
-Активных: 46, пропущено: 9. Теги из: Google-таблица
+Активных: 47, пропущено: 8. Теги из: Google-таблица
 
 Активные без тегов (не участвуют в подборе):
   day/novogodnyaya-noch-v-peterburge-s-shampanskim
@@ -10,4 +10,4 @@
   avtobusnye-ehkskursii/ekskursiya-v-kronshtadt
 
 В таблице есть, среди активных нет:
-  avtobusnye-ehkskursii/obzornaya-avtobusnaya-ekskursiya-sankt-peterburg  (нет ближайшей даты)
+  нет
