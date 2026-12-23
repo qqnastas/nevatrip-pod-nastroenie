@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:45:58+00:00",
+ "generated": "2026-12-23T02:20:19+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -342,6 +342,33 @@
    ]
   },
   {
+   "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi",
+   "title": "Обзорная экскурсия по Петербургу с посещением Эрмитажа",
+   "price_from": 2050,
+   "duration": "от 2,5 до 3 часов",
+   "duration_sec": 10798,
+   "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
+   "next_time": 1798018200,
+   "tags": [
+    "guide",
+    "museum",
+    "palace",
+    "indoor"
+   ],
+   "format": "Автобус",
+   "photo": "img/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
+   "photo_xl": "img/xl/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
+   "age_min": 0,
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
    "uri": "avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti",
    "title": "Обзорная экскурсия с посещением Петропавловской крепости",
    "price_from": 750,
@@ -454,33 +481,6 @@
    "age_min": 0,
    "days": [
     0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi",
-   "title": "Обзорная экскурсия по Петербургу с посещением Эрмитажа",
-   "price_from": 2050,
-   "duration": "от 2,5 до 3 часов",
-   "duration_sec": 10798,
-   "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
-   "next_time": 1798018200,
-   "tags": [
-    "guide",
-    "museum",
-    "palace",
-    "indoor"
-   ],
-   "format": "Автобус",
-   "photo": "img/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
-   "photo_xl": "img/xl/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
-   "age_min": 0,
-   "days": [
     1,
     2,
     3,
