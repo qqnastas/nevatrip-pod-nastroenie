@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:22:47+00:00",
+ "generated": "2026-12-24T17:44:49+00:00",
  "items": [
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
@@ -44,7 +44,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "next_time": 1798124400,
+   "next_time": 1798225200,
    "tags": [
     "food",
     "newyear",
@@ -77,7 +77,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "next_time": 1798110000,
+   "next_time": 1798196400,
    "tags": [
     "newyear",
     "water",
@@ -220,7 +220,7 @@
    "duration": "2 часа",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/image.jpg",
-   "next_time": 1798111800,
+   "next_time": 1798198200,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
@@ -286,7 +286,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 9000,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
-   "next_time": 1798111800,
+   "next_time": 1798284600,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
@@ -301,7 +301,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2364847881-1.jpg",
-   "next_time": 1798111800,
+   "next_time": 1798284600,
    "tags": [
     "guide",
     "history",
@@ -382,7 +382,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1798124400,
+   "next_time": 1798210800,
    "tags": [
     "night",
     "guide"
@@ -660,7 +660,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1798122600,
+   "next_time": 1798209000,
    "tags": [
     "mystic",
     "night",
@@ -729,7 +729,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1798122600,
+   "next_time": 1798185600,
    "tags": [
     "guide",
     "short"
@@ -1040,7 +1040,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/peshie-ekskursii/roskoshnaya-dvortsovaya-lestnitsa-s-posetitelyami-1.jpg",
-   "next_time": 1798196400,
+   "next_time": 1798527600,
    "tags": [
     "indoor",
     "history",
