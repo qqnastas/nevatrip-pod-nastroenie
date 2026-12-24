@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T02:39:14+00:00",
+ "generated": "2026-12-24T10:22:47+00:00",
  "items": [
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
@@ -106,7 +106,7 @@
    "duration": "13 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/day/elochnyie-igrushki.jpg",
-   "next_time": 1798086600,
+   "next_time": 1798950600,
    "tags": [
     "masterclass",
     "trip",
@@ -328,7 +328,7 @@
    "duration": "от 3 до 3,5 часов",
    "duration_sec": 10800,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "next_time": 1798099200,
+   "next_time": 1798185600,
    "tags": [
     "guide",
     "history"
@@ -354,7 +354,7 @@
    "duration": " 6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1277641705-1.jpg",
-   "next_time": 1798097400,
+   "next_time": 1798183800,
    "tags": [
     "palace",
     "trip",
@@ -423,7 +423,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
-   "next_time": 1798104600,
+   "next_time": 1798191000,
    "tags": [
     "guide",
     "museum",
@@ -450,7 +450,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1798104600,
+   "next_time": 1798191000,
    "tags": [
     "guide",
     "short"
@@ -476,7 +476,7 @@
    "duration": "от 6 до 7 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2584897311-1.jpg",
-   "next_time": 1798102800,
+   "next_time": 1798189200,
    "tags": [
     "palace",
     "trip",
@@ -499,7 +499,7 @@
    "duration": "5 часов",
    "duration_sec": 17999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2568589631-1.jpg",
-   "next_time": 1798105500,
+   "next_time": 1798364700,
    "tags": [
     "palace",
     "trip",
@@ -591,7 +591,7 @@
    "duration": "от 5 до 5,5 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2539786965-1.jpg",
-   "next_time": 1798099200,
+   "next_time": 1798531200,
    "tags": [
     "palace",
     "trip",
@@ -636,7 +636,7 @@
    "duration": "11 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2621995737-1.jpg",
-   "next_time": 1798091100,
+   "next_time": 1798177500,
    "tags": [
     "trip",
     "history",
@@ -729,7 +729,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1798099200,
+   "next_time": 1798122600,
    "tags": [
     "guide",
     "short"
@@ -801,7 +801,7 @@
    "duration": "6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2733432683-1.jpg",
-   "next_time": 1798101000,
+   "next_time": 1798273800,
    "tags": [
     "palace",
     "trip",
@@ -942,7 +942,7 @@
    "duration": "2 часа",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/17ee48cc-b590-45a2-8e81-c7c372bd81bf-1.jpg",
-   "next_time": 1798201800,
+   "next_time": 1798281000,
    "tags": [
     "palace",
     "indoor",
