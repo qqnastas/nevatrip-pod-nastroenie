@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T17:44:49+00:00",
+ "generated": "2026-12-24T22:54:40+00:00",
  "items": [
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
@@ -364,32 +364,6 @@
    "format": "Выезд",
    "photo": "img/ekskursiya-v-pushkin-s-poseshcheniem-liceya.jpg",
    "photo_xl": "img/xl/ekskursiya-v-pushkin-s-poseshcheniem-liceya.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/avtobusnaya-ekskursiya-po-vechernemu-peterburgu",
-   "title": "Автобусная экскурсия по вечернему Петербургу",
-   "price_from": 750,
-   "duration": "от 2,5 до 3 часов",
-   "duration_sec": 10799,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1798210800,
-   "tags": [
-    "night",
-    "guide"
-   ],
-   "format": "Автобус",
-   "photo": "img/avtobusnaya-ekskursiya-po-vechernemu-peterburgu.jpg",
-   "photo_xl": "img/xl/avtobusnaya-ekskursiya-po-vechernemu-peterburgu.jpg",
    "age_min": 0,
    "days": [
     0,
