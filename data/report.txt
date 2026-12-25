@@ -1,4 +1,4 @@
-Активных: 45, пропущено: 10. Теги из: Google-таблица
+Активных: 46, пропущено: 9. Теги из: Google-таблица
 
 Активные без тегов (не участвуют в подборе):
   day/novogodnyaya-noch-v-peterburge-s-shampanskim
@@ -11,4 +11,3 @@
 
 В таблице есть, среди активных нет:
   day/katolicheskoe-rozhdestvo-v-peterburge  (нет ближайшей даты)
-  avtobusnye-ehkskursii/avtobusnaya-ekskursiya-po-vechernemu-peterburgu  (нет ближайшей даты)
