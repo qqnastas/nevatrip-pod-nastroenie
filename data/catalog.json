@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:31:20+00:00",
+ "generated": "2026-12-25T17:45:48+00:00",
  "items": [
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
@@ -77,7 +77,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "next_time": 1798196400,
+   "next_time": 1798275600,
    "tags": [
     "newyear",
     "water",
@@ -220,7 +220,7 @@
    "duration": "2 часа",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/image.jpg",
-   "next_time": 1798198200,
+   "next_time": 1798284600,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
@@ -322,6 +322,33 @@
    ]
   },
   {
+   "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi",
+   "title": "Обзорная экскурсия по Петербургу с посещением Эрмитажа",
+   "price_from": 2050,
+   "duration": "от 2,5 до 3 часов",
+   "duration_sec": 10798,
+   "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
+   "next_time": 1798277400,
+   "tags": [
+    "guide",
+    "museum",
+    "palace",
+    "indoor"
+   ],
+   "format": "Автобус",
+   "photo": "img/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
+   "photo_xl": "img/xl/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
+   "age_min": 0,
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
    "uri": "avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti",
    "title": "Обзорная экскурсия с посещением Петропавловской крепости",
    "price_from": 750,
@@ -382,7 +409,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1798210800,
+   "next_time": 1798297200,
    "tags": [
     "night",
     "guide"
@@ -659,7 +686,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1798209000,
+   "next_time": 1798295400,
    "tags": [
     "mystic",
     "night",
@@ -687,7 +714,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1798209000,
+   "next_time": 1798272000,
    "tags": [
     "guide",
     "short"
@@ -797,7 +824,7 @@
    "duration": "от 12 до 13 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2688176861-1.jpg",
-   "next_time": 1798261200,
+   "next_time": 1798520400,
    "tags": [
     "trip",
     "history",
@@ -819,7 +846,7 @@
    "duration": "10 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2733139345-3.jpg",
-   "next_time": 1798264800,
+   "next_time": 1798869600,
    "tags": [
     "trip",
     "history",
@@ -842,7 +869,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-v-kunstkameru.jpg",
-   "next_time": 1798281000,
+   "next_time": 1798367400,
    "tags": [
     "museum",
     "indoor",
@@ -868,7 +895,7 @@
    "duration": "от 1 часа 30 минут до 2 часов",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/muzei/shutterstock_2509233295-1.jpg",
-   "next_time": 1798621200,
+   "next_time": 1798880400,
    "tags": [
     "museum",
     "indoor",
@@ -940,7 +967,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-na-kreyser-avrora-1.jpg",
-   "next_time": 1798200000,
+   "next_time": 1798272000,
    "tags": [
     "museum",
     "history",
@@ -953,6 +980,30 @@
    "age_min": 0,
    "days": [
     2,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "uri": "peshie-ekskursii/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha",
+   "title": "Экскурсия в Бриллиантовую кладовую Эрмитажа в мини-группе",
+   "price_from": 3750,
+   "duration": "1 час 30 минут",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/4aaebd9d-ad8b-4f5c-83fb-872b0c770b44-1.jpg",
+   "next_time": 1798367400,
+   "tags": [
+    "museum",
+    "indoor",
+    "guide",
+    "short"
+   ],
+   "format": "Пешком",
+   "photo": "img/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha.jpg",
+   "photo_xl": "img/xl/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha.jpg",
+   "age_min": 0,
+   "days": [
     4,
     5,
     6
@@ -989,7 +1040,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/peshie-ekskursii/roskoshnaya-dvortsovaya-lestnitsa-s-posetitelyami-1.jpg",
-   "next_time": 1798527600,
+   "next_time": 1799827200,
    "tags": [
     "indoor",
     "history",
