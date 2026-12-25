@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T03:06:44+00:00",
+ "generated": "2026-12-25T10:31:20+00:00",
  "items": [
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
@@ -322,40 +322,13 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi",
-   "title": "Обзорная экскурсия по Петербургу с посещением Эрмитажа",
-   "price_from": 2050,
-   "duration": "от 2,5 до 3 часов",
-   "duration_sec": 10798,
-   "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
-   "next_time": 1798191000,
-   "tags": [
-    "guide",
-    "museum",
-    "palace",
-    "indoor"
-   ],
-   "format": "Автобус",
-   "photo": "img/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
-   "photo_xl": "img/xl/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
-   "age_min": 0,
-   "days": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti",
    "title": "Обзорная экскурсия с посещением Петропавловской крепости",
    "price_from": 750,
    "duration": "от 3 до 3,5 часов",
    "duration_sec": 10800,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "next_time": 1798185600,
+   "next_time": 1798272000,
    "tags": [
     "guide",
     "history"
@@ -381,7 +354,7 @@
    "duration": " 6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1277641705-1.jpg",
-   "next_time": 1798183800,
+   "next_time": 1798270200,
    "tags": [
     "palace",
     "trip",
@@ -435,7 +408,7 @@
    "duration": "от 6,5 до 7 часов",
    "duration_sec": 18001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/gatchina-1.jpg",
-   "next_time": 1798187400,
+   "next_time": 1798533000,
    "tags": [],
    "format": "",
    "photo": "img/ehkskursiya-v-gatchinu-na-avtobuse.jpg",
@@ -450,7 +423,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1798191000,
+   "next_time": 1798277400,
    "tags": [
     "guide",
     "short"
@@ -500,7 +473,7 @@
    "duration": "11 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2621995737-1.jpg",
-   "next_time": 1798177500,
+   "next_time": 1798263900,
    "tags": [
     "trip",
     "history",
@@ -592,7 +565,7 @@
    "duration": "от 6 до 7 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2584897311-1.jpg",
-   "next_time": 1798189200,
+   "next_time": 1798275600,
    "tags": [
     "palace",
     "trip",
@@ -654,6 +627,32 @@
    ]
   },
   {
+   "uri": "avtobusnye-ehkskursii/ekskursiya-v-kronshtadt-morskoy-sobor-ostrov-fortov",
+   "title": "Экскурсия в Кронштадт: Морской собор и парк «Остров фортов»",
+   "price_from": 2400,
+   "duration": "6 часов",
+   "duration_sec": 18001,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2260167989-1.jpg",
+   "next_time": 1799489700,
+   "tags": [
+    "trip",
+    "history"
+   ],
+   "format": "Выезд",
+   "photo": "img/ekskursiya-v-kronshtadt-morskoy-sobor-ostrov-fortov.jpg",
+   "photo_xl": "img/xl/ekskursiya-v-kronshtadt-morskoy-sobor-ostrov-fortov.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
    "uri": "avtobusnye-ehkskursii/misticheskij-peterburg-ekskursiya",
    "title": "Экскурсия на автобусе «Мистический Петербург — мифы и легенды»",
    "price_from": 790,
@@ -682,39 +681,13 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/ekskursiya-v-kronshtadt-morskoy-sobor-ostrov-fortov",
-   "title": "Экскурсия в Кронштадт: Морской собор и парк «Остров фортов»",
-   "price_from": 2400,
-   "duration": "6 часов",
-   "duration_sec": 18001,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2260167989-1.jpg",
-   "next_time": 1799489700,
-   "tags": [
-    "trip",
-    "history"
-   ],
-   "format": "Выезд",
-   "photo": "img/ekskursiya-v-kronshtadt-morskoy-sobor-ostrov-fortov.jpg",
-   "photo_xl": "img/xl/ekskursiya-v-kronshtadt-morskoy-sobor-ostrov-fortov.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu",
    "title": "Обзорная экскурсия на автобусе по центру Санкт-Петербурга",
    "price_from": 890,
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1798185600,
+   "next_time": 1798209000,
    "tags": [
     "guide",
     "short"
@@ -740,7 +713,7 @@
    "duration": "от 5 до 5,5 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2567485577-1.jpg",
-   "next_time": 1798189200,
+   "next_time": 1798362000,
    "tags": [
     "palace",
     "trip",
@@ -763,7 +736,7 @@
    "duration": "6 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2590469661-1.jpg",
-   "next_time": 1798189200,
+   "next_time": 1798362000,
    "tags": [],
    "format": "",
    "photo": "img/ekskursiya-v-kronshtadt.jpg",
@@ -980,30 +953,6 @@
    "age_min": 0,
    "days": [
     2,
-    4,
-    5,
-    6
-   ]
-  },
-  {
-   "uri": "peshie-ekskursii/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha",
-   "title": "Экскурсия в Бриллиантовую кладовую Эрмитажа в мини-группе",
-   "price_from": 3750,
-   "duration": "1 час 30 минут",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/4aaebd9d-ad8b-4f5c-83fb-872b0c770b44-1.jpg",
-   "next_time": 1798194600,
-   "tags": [
-    "museum",
-    "indoor",
-    "guide",
-    "short"
-   ],
-   "format": "Пешком",
-   "photo": "img/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha.jpg",
-   "photo_xl": "img/xl/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha.jpg",
-   "age_min": 0,
-   "days": [
     4,
     5,
     6
