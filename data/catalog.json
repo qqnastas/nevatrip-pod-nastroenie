@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:54:14+00:00",
+ "generated": "2026-12-27T07:14:54+00:00",
  "items": [
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
@@ -220,7 +220,7 @@
    "duration": "2 часа",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/image.jpg",
-   "next_time": 1798457400,
+   "next_time": 1798799400,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
@@ -638,7 +638,7 @@
    "duration": "10 часов ",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2384308627-1.jpg",
-   "next_time": 1798349400,
+   "next_time": 1798608600,
    "tags": [
     "trip",
     "history",
@@ -803,7 +803,7 @@
    "duration": "от 16,5 до 17 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_776684599-1.jpg",
-   "next_time": 1798344000,
+   "next_time": 1798948800,
    "tags": [
     "trip",
     "guide"
