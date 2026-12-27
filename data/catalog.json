@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:37:39+00:00",
+ "generated": "2026-12-27T19:46:59+00:00",
  "items": [
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
@@ -44,7 +44,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "next_time": 1798387200,
+   "next_time": 1798570800,
    "tags": [
     "food",
     "newyear",
@@ -170,7 +170,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2054683877-1.jpg",
-   "next_time": 1798383600,
+   "next_time": 1798470000,
    "tags": [
     "newyear",
     "lights",
@@ -276,6 +276,21 @@
    "format": "",
    "photo": "img/zimniy-peterburg-s-vody.jpg",
    "photo_xl": "img/xl/zimniy-peterburg-s-vody.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
+   "uri": "avtobusnye-ehkskursii/obzornaya-ekskursiya-marchellis",
+   "title": "Обзорная экскурсия по Петербургу + сертификат в «Марчеллис»",
+   "price_from": 790,
+   "duration": "2 часа 30 минут",
+   "duration_sec": 9000,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
+   "next_time": 1798457400,
+   "tags": [],
+   "format": "",
+   "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
+   "photo_xl": "img/xl/obzornaya-ekskursiya-marchellis.jpg",
    "age_min": 0,
    "days": null
   },
@@ -393,7 +408,7 @@
    "duration": "от 2,5 до 3 часов",
    "duration_sec": 10799,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1798383600,
+   "next_time": 1798470000,
    "tags": [
     "night",
     "guide"
@@ -426,6 +441,33 @@
    "photo_xl": "img/xl/ehkskursiya-v-gatchinu-na-avtobuse.jpg",
    "age_min": 0,
    "days": null
+  },
+  {
+   "uri": "avtobusnye-ehkskursii/obzornaya-avtobusnaya-ekskursiya-sankt-peterburg",
+   "title": "Обзорная автобусная экскурсия по центру Санкт-Петербурга",
+   "price_from": 790,
+   "duration": "2 часа 30 минут",
+   "duration_sec": 10798,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2364847881-1.jpg",
+   "next_time": 1798457400,
+   "tags": [
+    "guide",
+    "history",
+    "cozy"
+   ],
+   "format": "Автобус",
+   "photo": "img/obzornaya-avtobusnaya-ekskursiya-sankt-peterburg.jpg",
+   "photo_xl": "img/xl/obzornaya-avtobusnaya-ekskursiya-sankt-peterburg.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "uri": "avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-v-strelnu",
@@ -638,6 +680,32 @@
    ]
   },
   {
+   "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu",
+   "title": "Обзорная экскурсия на автобусе по центру Санкт-Петербурга",
+   "price_from": 890,
+   "duration": "1 час 30 минут",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
+   "next_time": 1798444800,
+   "tags": [
+    "guide",
+    "short"
+   ],
+   "format": "Автобус",
+   "photo": "img/obzornaya-ehkskursiiya-po-peterburgu.jpg",
+   "photo_xl": "img/xl/obzornaya-ehkskursiiya-po-peterburgu.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
    "uri": "avtobusnye-ehkskursii/avtobusnaya-ekskursiya-v-pushkin",
    "title": "Автобусная экскурсия в Пушкин с посещением Янтарной комнаты",
    "price_from": 3850,
@@ -674,6 +742,34 @@
    "photo_xl": "img/xl/ekskursiya-v-kronshtadt.jpg",
    "age_min": 0,
    "days": null
+  },
+  {
+   "uri": "avtobusnye-ehkskursii/misticheskij-peterburg-ekskursiya",
+   "title": "Экскурсия на автобусе «Мистический Петербург — мифы и легенды»",
+   "price_from": 790,
+   "duration": "от 2 до 2,5 часов",
+   "duration_sec": 10798,
+   "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
+   "next_time": 1798468200,
+   "tags": [
+    "mystic",
+    "night",
+    "guide",
+    "history"
+   ],
+   "format": "Автобус",
+   "photo": "img/misticheskij-peterburg-ekskursiya.jpg",
+   "photo_xl": "img/xl/misticheskij-peterburg-ekskursiya.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "uri": "avtobusnye-ehkskursii/ekskursiya-v-petergof",
