@@ -12,5 +12,5 @@
   avtobusnye-ehkskursii/ekskursiya-v-kronshtadt
 
 В таблице есть, среди активных нет:
-  day/rozhdestvenskiy-uzhin-kruiz-po-neve  (дата в прошлом)
   day/katolicheskoe-rozhdestvo-v-peterburge  (метка: Сезон закончился)
+  avtobusnye-ehkskursii/ekskursiya-v-pushkin-s-poseshcheniem-liceya  (нет ближайшей даты)

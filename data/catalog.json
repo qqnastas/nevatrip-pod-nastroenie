@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:00:59+00:00",
+ "generated": "2026-12-29T23:38:31+00:00",
  "items": [
   {
    "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
@@ -36,6 +36,39 @@
    "photo_xl": "img/xl/novogodnyaya-noch-v-peterburge-s-shampanskim.jpg",
    "age_min": 0,
    "days": null
+  },
+  {
+   "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
+   "title": "Рождественский ужин-круиз по Неве",
+   "price_from": 2500,
+   "duration": "1 час 30 минут",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "next_time": 1798657200,
+   "tags": [
+    "food",
+    "newyear",
+    "lights",
+    "water",
+    "cozy",
+    "music",
+    "night",
+    "short"
+   ],
+   "format": "Теплоход",
+   "photo": "img/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "photo_xl": "img/xl/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "photo_inv": "img/inv/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
@@ -283,7 +316,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7199,
    "img": "https://nevatrip.ru/assets/img/e/day/lomonosov-novogodnie-prazdniki-sm.jpg",
-   "next_time": 1798567200,
+   "next_time": 1798624800,
    "tags": [],
    "format": "",
    "photo": "img/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki.jpg",
@@ -401,34 +434,6 @@
    "format": "Автобус",
    "photo": "img/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
    "photo_xl": "img/xl/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
-   "uri": "avtobusnye-ehkskursii/ekskursiya-v-pushkin-s-poseshcheniem-liceya",
-   "title": "Экскурсия в Пушкин с посещением лицея и Янтарной комнаты",
-   "price_from": 4500,
-   "duration": " 6 часов",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1277641705-1.jpg",
-   "next_time": 1798615800,
-   "tags": [
-    "palace",
-    "trip",
-    "history",
-    "guide"
-   ],
-   "format": "Выезд",
-   "photo": "img/ekskursiya-v-pushkin-s-poseshcheniem-liceya.jpg",
-   "photo_xl": "img/xl/ekskursiya-v-pushkin-s-poseshcheniem-liceya.jpg",
    "age_min": 0,
    "days": [
     0,
