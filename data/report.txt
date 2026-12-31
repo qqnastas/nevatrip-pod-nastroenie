@@ -1,7 +1,6 @@
-Активных: 45, пропущено: 14. Теги из: Google-таблица
+Активных: 42, пропущено: 17. Теги из: Google-таблица
 
 Активные без тегов (не участвуют в подборе):
-  day/novogodnyaya-noch-v-peterburge-s-shampanskim
   day/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki
   day/novogodnij-imperskij-peterburg
   day/novogodnij-disko-kruiz-s-dj
@@ -12,7 +11,9 @@
   avtobusnye-ehkskursii/ekskursiya-v-kronshtadt
 
 В таблице есть, среди активных нет:
+  day/ehkskursiya-v-novogodnyuyu-noch  (нет ближайшей даты)
   day/katolicheskoe-rozhdestvo-v-peterburge  (метка: Сезон закончился)
+  avtobusnye-ehkskursii/avtobusnaya-ekskursiya-po-vechernemu-peterburgu  (нет ближайшей даты)
   avtobusnye-ehkskursii/avtobusnayia-ekskursiya-v-pushkin-pavlovsk  (нет ближайшей даты)
   avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-kreposti-severo-zapada  (нет ближайшей даты)
   avtobusnye-ehkskursii/ekskursiya-v-pushkin-s-poseshcheniem-liceya  (нет ближайшей даты)

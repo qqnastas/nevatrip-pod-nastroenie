@@ -1,42 +1,6 @@
 {
- "generated": "2026-12-30T21:24:16+00:00",
+ "generated": "2026-12-31T02:42:35+00:00",
  "items": [
-  {
-   "uri": "day/ehkskursiya-v-novogodnyuyu-noch",
-   "title": "Волшебная встреча Нового года 2027",
-   "price_from": 5600,
-   "duration": "6 часов",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/day/ehkskursiya-v-novogodnyuyu-noch.jpg",
-   "next_time": 1798732800,
-   "tags": [
-    "newyear",
-    "festive",
-    "night",
-    "lights",
-    "music"
-   ],
-   "format": "Автобус",
-   "photo": "img/ehkskursiya-v-novogodnyuyu-noch.jpg",
-   "photo_xl": "img/xl/ehkskursiya-v-novogodnyuyu-noch.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
-   "uri": "day/novogodnyaya-noch-v-peterburge-s-shampanskim",
-   "title": "Новогодняя ночь 2027 в Петербурге — автобусная экскурсия с шампанским",
-   "price_from": 6000,
-   "duration": "от 4,5 до 5 часов",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/novyj-god-v-peterburge/avtobusnaya-ekskursiya-pod-novyj-god.jpg",
-   "next_time": 1798740000,
-   "tags": [],
-   "format": "",
-   "photo": "img/novogodnyaya-noch-v-peterburge-s-shampanskim.jpg",
-   "photo_xl": "img/xl/novogodnyaya-noch-v-peterburge-s-shampanskim.jpg",
-   "age_min": 0,
-   "days": null
-  },
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
    "title": "Рождественский ужин-круиз по Неве",
@@ -446,32 +410,6 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/avtobusnaya-ekskursiya-po-vechernemu-peterburgu",
-   "title": "Автобусная экскурсия по вечернему Петербургу",
-   "price_from": 750,
-   "duration": "от 2,5 до 3 часов",
-   "duration_sec": 10799,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/vecher-gl-1.jpg",
-   "next_time": 1798729200,
-   "tags": [
-    "night",
-    "guide"
-   ],
-   "format": "Автобус",
-   "photo": "img/avtobusnaya-ekskursiya-po-vechernemu-peterburgu.jpg",
-   "photo_xl": "img/xl/avtobusnaya-ekskursiya-po-vechernemu-peterburgu.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/avtobusnaya-ehkskursiya-v-strelnu",
    "title": "Экскурсия в Стрельну с посещением Константиновского дворца",
    "price_from": 2790,
@@ -638,29 +576,6 @@
    ]
   },
   {
-   "uri": "avtobusnye-ehkskursii/avtobusnaya-ekskursiya-v-pushkin",
-   "title": "Автобусная экскурсия в Пушкин с посещением Янтарной комнаты",
-   "price_from": 3850,
-   "duration": "от 5 до 5,5 часов",
-   "duration_sec": 35999,
-   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2567485577-1.jpg",
-   "next_time": 1798880400,
-   "tags": [
-    "palace",
-    "trip",
-    "history"
-   ],
-   "format": "Выезд",
-   "photo": "img/avtobusnaya-ekskursiya-v-pushkin.jpg",
-   "photo_xl": "img/xl/avtobusnaya-ekskursiya-v-pushkin.jpg",
-   "age_min": 0,
-   "days": [
-    2,
-    4,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu",
    "title": "Обзорная экскурсия на автобусе по центру Санкт-Петербурга",
    "price_from": 890,
@@ -683,6 +598,29 @@
     3,
     4,
     5,
+    6
+   ]
+  },
+  {
+   "uri": "avtobusnye-ehkskursii/avtobusnaya-ekskursiya-v-pushkin",
+   "title": "Автобусная экскурсия в Пушкин с посещением Янтарной комнаты",
+   "price_from": 3850,
+   "duration": "от 5 до 5,5 часов",
+   "duration_sec": 35999,
+   "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2567485577-1.jpg",
+   "next_time": 1798880400,
+   "tags": [
+    "palace",
+    "trip",
+    "history"
+   ],
+   "format": "Выезд",
+   "photo": "img/avtobusnaya-ekskursiya-v-pushkin.jpg",
+   "photo_xl": "img/xl/avtobusnaya-ekskursiya-v-pushkin.jpg",
+   "age_min": 0,
+   "days": [
+    2,
+    4,
     6
    ]
   },
