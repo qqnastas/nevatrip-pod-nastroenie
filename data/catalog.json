@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:54:44+00:00",
+ "generated": "2026-12-31T18:45:38+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -8,7 +8,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "next_time": 1798830000,
+   "next_time": 1798822800,
    "tags": [
     "food",
     "newyear",
@@ -41,7 +41,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7199,
    "img": "https://nevatrip.ru/assets/img/e/day/lomonosov-novogodnie-prazdniki-sm.jpg",
-   "next_time": 1798718400,
+   "next_time": 1798797600,
    "tags": [],
    "format": "",
    "photo": "img/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki.jpg",
@@ -85,26 +85,11 @@
    "duration": "1 час 10 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/novogodnij-imperskij-teplohod.jpg",
-   "next_time": 1798720200,
+   "next_time": 1798797600,
    "tags": [],
    "format": "",
    "photo": "img/novogodnij-imperskij-peterburg.jpg",
    "photo_xl": "img/xl/novogodnij-imperskij-peterburg.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
-   "uri": "day/novogodnij-disko-kruiz-s-dj",
-   "title": "Новогодний диско-круиз с DJ",
-   "price_from": 2190,
-   "duration": "1 час 30 минут",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/novogodnij-disko-kruiz-konfetti.jpg",
-   "next_time": 1798738200,
-   "tags": [],
-   "format": "",
-   "photo": "img/novogodnij-disko-kruiz-s-dj.jpg",
-   "photo_xl": "img/xl/novogodnij-disko-kruiz-s-dj.jpg",
    "age_min": 0,
    "days": null
   },
@@ -295,7 +280,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 9000,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
-   "next_time": 1798716600,
+   "next_time": 1798803000,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
@@ -304,13 +289,40 @@
    "days": null
   },
   {
+   "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi",
+   "title": "Обзорная экскурсия по Петербургу с посещением Эрмитажа",
+   "price_from": 2050,
+   "duration": "от 2,5 до 3 часов",
+   "duration_sec": 10798,
+   "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
+   "next_time": 1798876800,
+   "tags": [
+    "guide",
+    "museum",
+    "palace",
+    "indoor"
+   ],
+   "format": "Автобус",
+   "photo": "img/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
+   "photo_xl": "img/xl/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
+   "age_min": 0,
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
    "uri": "avtobusnye-ehkskursii/obzornaya-avtobusnaya-ekskursiya-sankt-peterburg",
    "title": "Обзорная автобусная экскурсия по центру Санкт-Петербурга",
    "price_from": 790,
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2364847881-1.jpg",
-   "next_time": 1798716600,
+   "next_time": 1798803000,
    "tags": [
     "guide",
     "history",
@@ -738,7 +750,7 @@
    "duration": "1 час",
    "duration_sec": 3599,
    "img": "https://nevatrip.ru/assets/img/e/day/ekskursiya-v-kunstkameru.jpg",
-   "next_time": 1798885800,
+   "next_time": 1798882200,
    "tags": [
     "museum",
     "indoor",
@@ -805,6 +817,31 @@
    ]
   },
   {
+   "uri": "peshie-ekskursii/ekskursiya-v-yusupovskiy-dvorets",
+   "title": "Экскурсия «Величие и загадки Юсуповского дворца»",
+   "price_from": 3150,
+   "duration": "2 часа",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/17ee48cc-b590-45a2-8e81-c7c372bd81bf-1.jpg",
+   "next_time": 1798795800,
+   "tags": [
+    "palace",
+    "indoor",
+    "history",
+    "mystic",
+    "short"
+   ],
+   "format": "Пешком",
+   "photo": "img/ekskursiya-v-yusupovskiy-dvorets.jpg",
+   "photo_xl": "img/xl/ekskursiya-v-yusupovskiy-dvorets.jpg",
+   "age_min": 0,
+   "days": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
    "uri": "peshie-ekskursii/ekskursiya-na-kreyser-avrora",
    "title": "Экскурсия на крейсер «Аврора» без очереди",
    "price_from": 1980,
@@ -830,13 +867,37 @@
    ]
   },
   {
+   "uri": "peshie-ekskursii/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha",
+   "title": "Экскурсия в Бриллиантовую кладовую Эрмитажа в мини-группе",
+   "price_from": 3750,
+   "duration": "1 час 30 минут",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/4aaebd9d-ad8b-4f5c-83fb-872b0c770b44-1.jpg",
+   "next_time": 1798881300,
+   "tags": [
+    "museum",
+    "indoor",
+    "guide",
+    "short"
+   ],
+   "format": "Пешком",
+   "photo": "img/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha.jpg",
+   "photo_xl": "img/xl/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha.jpg",
+   "age_min": 0,
+   "days": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
    "uri": "peshie-ekskursii/ekskursiya-v-zolotuyu-kladovuyu-ermitazha",
    "title": "Экскурсия в Золотую кладовую Эрмитажа в мини-группе",
    "price_from": 2880,
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/peshie-ekskursii/shutterstock_109813364-1.jpg",
-   "next_time": 1798718400,
+   "next_time": 1798885800,
    "tags": [
     "museum",
     "indoor",
