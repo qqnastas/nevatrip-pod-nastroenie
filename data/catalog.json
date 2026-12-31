@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T02:42:35+00:00",
+ "generated": "2026-12-31T10:54:44+00:00",
  "items": [
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
@@ -8,7 +8,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "next_time": 1798916400,
+   "next_time": 1798830000,
    "tags": [
     "food",
     "newyear",
@@ -41,7 +41,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7199,
    "img": "https://nevatrip.ru/assets/img/e/day/lomonosov-novogodnie-prazdniki-sm.jpg",
-   "next_time": 1798711200,
+   "next_time": 1798718400,
    "tags": [],
    "format": "",
    "photo": "img/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki.jpg",
@@ -56,7 +56,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "next_time": 1798966800,
+   "next_time": 1798794000,
    "tags": [
     "newyear",
     "water",
@@ -85,7 +85,7 @@
    "duration": "1 час 10 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/novogodnij-imperskij-teplohod.jpg",
-   "next_time": 1798707000,
+   "next_time": 1798720200,
    "tags": [],
    "format": "",
    "photo": "img/novogodnij-imperskij-peterburg.jpg",
@@ -304,33 +304,6 @@
    "days": null
   },
   {
-   "uri": "avtobusnye-ehkskursii/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi",
-   "title": "Обзорная экскурсия по Петербургу с посещением Эрмитажа",
-   "price_from": 2050,
-   "duration": "от 2,5 до 3 часов",
-   "duration_sec": 10798,
-   "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2757587345-1.jpg",
-   "next_time": 1798709400,
-   "tags": [
-    "guide",
-    "museum",
-    "palace",
-    "indoor"
-   ],
-   "format": "Автобус",
-   "photo": "img/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
-   "photo_xl": "img/xl/obzornaya-ehkskursiya-s-poseshcheniem-ehrmitazha-bez-ocheredi.jpg",
-   "age_min": 0,
-   "days": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "avtobusnye-ehkskursii/obzornaya-avtobusnaya-ekskursiya-sankt-peterburg",
    "title": "Обзорная автобусная экскурсия по центру Санкт-Петербурга",
    "price_from": 790,
@@ -364,7 +337,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1798709400,
+   "next_time": 1798795800,
    "tags": [
     "guide",
     "short"
@@ -390,7 +363,7 @@
    "duration": "от 3 до 3,5 часов",
    "duration_sec": 10800,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ekskursiya-s-posescheniem-petropavlovskoy-kreposti.jpg",
-   "next_time": 1798704000,
+   "next_time": 1798790400,
    "tags": [
     "guide",
     "history"
@@ -832,31 +805,6 @@
    ]
   },
   {
-   "uri": "peshie-ekskursii/ekskursiya-v-yusupovskiy-dvorets",
-   "title": "Экскурсия «Величие и загадки Юсуповского дворца»",
-   "price_from": 3150,
-   "duration": "2 часа",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/17ee48cc-b590-45a2-8e81-c7c372bd81bf-1.jpg",
-   "next_time": 1798706700,
-   "tags": [
-    "palace",
-    "indoor",
-    "history",
-    "mystic",
-    "short"
-   ],
-   "format": "Пешком",
-   "photo": "img/ekskursiya-v-yusupovskiy-dvorets.jpg",
-   "photo_xl": "img/xl/ekskursiya-v-yusupovskiy-dvorets.jpg",
-   "age_min": 0,
-   "days": [
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "peshie-ekskursii/ekskursiya-na-kreyser-avrora",
    "title": "Экскурсия на крейсер «Аврора» без очереди",
    "price_from": 1980,
@@ -876,30 +824,6 @@
    "age_min": 0,
    "days": [
     2,
-    4,
-    5,
-    6
-   ]
-  },
-  {
-   "uri": "peshie-ekskursii/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha",
-   "title": "Экскурсия в Бриллиантовую кладовую Эрмитажа в мини-группе",
-   "price_from": 3750,
-   "duration": "1 час 30 минут",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/4aaebd9d-ad8b-4f5c-83fb-872b0c770b44-1.jpg",
-   "next_time": 1798709400,
-   "tags": [
-    "museum",
-    "indoor",
-    "guide",
-    "short"
-   ],
-   "format": "Пешком",
-   "photo": "img/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha.jpg",
-   "photo_xl": "img/xl/ekskursiya-v-brilliantovuyu-kladovuyu-ermitazha.jpg",
-   "age_min": 0,
-   "days": [
     4,
     5,
     6
