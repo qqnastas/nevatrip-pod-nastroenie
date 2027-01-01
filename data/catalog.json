@@ -1,21 +1,6 @@
 {
- "generated": "2027-01-01T17:24:38+00:00",
+ "generated": "2027-01-01T23:37:35+00:00",
  "items": [
-  {
-   "uri": "day/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki",
-   "title": "Прогулка по Неве на теплоходе «Ломоносов» в новогодние праздники",
-   "price_from": 1500,
-   "duration": "1 час 30 минут",
-   "duration_sec": 7199,
-   "img": "https://nevatrip.ru/assets/img/e/day/lomonosov-novogodnie-prazdniki-sm.jpg",
-   "next_time": 1798833600,
-   "tags": [],
-   "format": "",
-   "photo": "img/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki.jpg",
-   "photo_xl": "img/xl/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki.jpg",
-   "age_min": 0,
-   "days": null
-  },
   {
    "uri": "day/novogodnij-imperskij-peterburg",
    "title": "Новогодний Имперский Петербург",
@@ -38,7 +23,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/novogodnij-disko-kruiz-konfetti.jpg",
-   "next_time": 1798824600,
+   "next_time": 1798911000,
    "tags": [],
    "format": "",
    "photo": "img/novogodnij-disko-kruiz-s-dj.jpg",
@@ -60,6 +45,39 @@
    "photo_xl": "img/xl/zimniy-peterburg-s-vody.jpg",
    "age_min": 0,
    "days": null
+  },
+  {
+   "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
+   "title": "Рождественский ужин-круиз по Неве",
+   "price_from": 2500,
+   "duration": "1 час 30 минут",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "next_time": 1799002800,
+   "tags": [
+    "food",
+    "newyear",
+    "lights",
+    "water",
+    "cozy",
+    "music",
+    "night",
+    "short"
+   ],
+   "format": "Теплоход",
+   "photo": "img/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "photo_xl": "img/xl/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "photo_inv": "img/inv/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
+   "age_min": 0,
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
