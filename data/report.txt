@@ -1,4 +1,4 @@
-Активных: 42, пропущено: 17. Теги из: Google-таблица
+Активных: 41, пропущено: 18. Теги из: Google-таблица
 
 Активные без тегов (не участвуют в подборе):
   day/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki
@@ -12,6 +12,7 @@
 
 В таблице есть, среди активных нет:
   day/ehkskursiya-v-novogodnyuyu-noch  (нет ближайшей даты)
+  day/rozhdestvenskiy-uzhin-kruiz-po-neve  (дата в прошлом)
   day/katolicheskoe-rozhdestvo-v-peterburge  (метка: Сезон закончился)
   avtobusnye-ehkskursii/avtobusnaya-ekskursiya-po-vechernemu-peterburgu  (нет ближайшей даты)
   avtobusnye-ehkskursii/avtobusnayia-ekskursiya-v-pushkin-pavlovsk  (нет ближайшей даты)

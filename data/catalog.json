@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T08:19:06+00:00",
+ "generated": "2027-01-01T17:24:38+00:00",
  "items": [
   {
    "uri": "day/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki",
@@ -8,7 +8,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7199,
    "img": "https://nevatrip.ru/assets/img/e/day/lomonosov-novogodnie-prazdniki-sm.jpg",
-   "next_time": 1798797600,
+   "next_time": 1798833600,
    "tags": [],
    "format": "",
    "photo": "img/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki.jpg",
@@ -23,7 +23,7 @@
    "duration": "1 час 10 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/novogodnij-imperskij-teplohod.jpg",
-   "next_time": 1798797600,
+   "next_time": 1798879800,
    "tags": [],
    "format": "",
    "photo": "img/novogodnij-imperskij-peterburg.jpg",
@@ -62,46 +62,13 @@
    "days": null
   },
   {
-   "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
-   "title": "Рождественский ужин-круиз по Неве",
-   "price_from": 2500,
-   "duration": "1 час 30 минут",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "next_time": 1798822800,
-   "tags": [
-    "food",
-    "newyear",
-    "lights",
-    "water",
-    "cozy",
-    "music",
-    "night",
-    "short"
-   ],
-   "format": "Теплоход",
-   "photo": "img/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "photo_xl": "img/xl/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "photo_inv": "img/inv/rozhdestvenskiy-uzhin-kruiz-po-neve.jpg",
-   "age_min": 0,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ]
-  },
-  {
    "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
    "title": "Новогодняя экскурсия по Неве",
    "price_from": 1800,
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/progulka-s-ekskursiey-na-teplohode-zimoy.jpg",
-   "next_time": 1798794000,
+   "next_time": 1799053200,
    "tags": [
     "newyear",
     "water",
@@ -231,7 +198,7 @@
    "duration": "от 5 до 5,5 часов",
    "duration_sec": 17999,
    "img": "https://nevatrip.ru/assets/img/e/day/novogodnij-kronshtadt.jpg",
-   "next_time": 1798806600,
+   "next_time": 1798893000,
    "tags": [
     "trip",
     "newyear",
@@ -252,7 +219,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2054683877-1.jpg",
-   "next_time": 1798815600,
+   "next_time": 1798902000,
    "tags": [
     "newyear",
     "lights",
@@ -280,7 +247,7 @@
    "duration": "2 часа",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/image.jpg",
-   "next_time": 1798799400,
+   "next_time": 1798885800,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
@@ -295,7 +262,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 9000,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_1909042168-3.jpg",
-   "next_time": 1798803000,
+   "next_time": 1798887600,
    "tags": [],
    "format": "",
    "photo": "img/obzornaya-ekskursiya-marchellis.jpg",
@@ -337,7 +304,7 @@
    "duration": "2 часа 30 минут",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2364847881-1.jpg",
-   "next_time": 1798803000,
+   "next_time": 1798887600,
    "tags": [
     "guide",
     "history",
@@ -364,7 +331,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/shutterstock_2688214545-1.jpg",
-   "next_time": 1798795800,
+   "next_time": 1798876800,
    "tags": [
     "guide",
     "short"
@@ -605,7 +572,7 @@
    "duration": "1 час 30 минут",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/obzornaya-ehkskursiiya-po-peterburgu.jpg",
-   "next_time": 1798799400,
+   "next_time": 1798876800,
    "tags": [
     "guide",
     "short"
@@ -646,7 +613,7 @@
    "duration": "от 2 до 2,5 часов",
    "duration_sec": 10798,
    "img": "https://nevatrip.ru/assets/img/e/zima/misticheskij-peterburg-ekskursiya_zima.jpg",
-   "next_time": 1798813800,
+   "next_time": 1798898400,
    "tags": [
     "mystic",
     "night",
@@ -720,7 +687,7 @@
    "duration": "от 12 до 13 часов",
    "duration_sec": 36001,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2688176861-1.jpg",
-   "next_time": 1798866000,
+   "next_time": 1799470800,
    "tags": [
     "trip",
     "history",
@@ -742,7 +709,7 @@
    "duration": "10 часов",
    "duration_sec": 35999,
    "img": "https://nevatrip.ru/assets/img/e/avtobusnye-ehkskursii/shutterstock_2733139345-3.jpg",
-   "next_time": 1798869600,
+   "next_time": 1799215200,
    "tags": [
     "trip",
     "history",
@@ -838,7 +805,7 @@
    "duration": "2 часа",
    "duration_sec": 7198,
    "img": "https://nevatrip.ru/assets/img/e/day/17ee48cc-b590-45a2-8e81-c7c372bd81bf-1.jpg",
-   "next_time": 1798795800,
+   "next_time": 1798885800,
    "tags": [
     "palace",
     "indoor",
