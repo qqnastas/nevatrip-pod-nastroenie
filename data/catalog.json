@@ -1,6 +1,66 @@
 {
- "generated": "2026-12-31T18:45:38+00:00",
+ "generated": "2027-01-01T00:35:29+00:00",
  "items": [
+  {
+   "uri": "day/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki",
+   "title": "Прогулка по Неве на теплоходе «Ломоносов» в новогодние праздники",
+   "price_from": 1500,
+   "duration": "1 час 30 минут",
+   "duration_sec": 7199,
+   "img": "https://nevatrip.ru/assets/img/e/day/lomonosov-novogodnie-prazdniki-sm.jpg",
+   "next_time": 1798797600,
+   "tags": [],
+   "format": "",
+   "photo": "img/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki.jpg",
+   "photo_xl": "img/xl/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
+   "uri": "day/novogodnij-imperskij-peterburg",
+   "title": "Новогодний Имперский Петербург",
+   "price_from": 1690,
+   "duration": "1 час 10 минут",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/novogodnij-imperskij-teplohod.jpg",
+   "next_time": 1798797600,
+   "tags": [],
+   "format": "",
+   "photo": "img/novogodnij-imperskij-peterburg.jpg",
+   "photo_xl": "img/xl/novogodnij-imperskij-peterburg.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
+   "uri": "day/novogodnij-disko-kruiz-s-dj",
+   "title": "Новогодний диско-круиз с DJ",
+   "price_from": 2190,
+   "duration": "1 час 30 минут",
+   "duration_sec": 7198,
+   "img": "https://nevatrip.ru/assets/img/e/day/novogodnij-disko-kruiz-konfetti.jpg",
+   "next_time": 1798824600,
+   "tags": [],
+   "format": "",
+   "photo": "img/novogodnij-disko-kruiz-s-dj.jpg",
+   "photo_xl": "img/xl/novogodnij-disko-kruiz-s-dj.jpg",
+   "age_min": 0,
+   "days": null
+  },
+  {
+   "uri": "day/zimniy-peterburg-s-vody",
+   "title": "Экскурсия на катере с воздушной подушкой «Зимний Петербург с воды»",
+   "price_from": 2490,
+   "duration": "от 40 минут до 1 часа",
+   "duration_sec": 3599,
+   "img": "https://nevatrip.ru/assets/img/e/day/zimniy-peterburg-s-vody.jpg",
+   "next_time": 1800086400,
+   "tags": [],
+   "format": "",
+   "photo": "img/zimniy-peterburg-s-vody.jpg",
+   "photo_xl": "img/xl/zimniy-peterburg-s-vody.jpg",
+   "age_min": 0,
+   "days": null
+  },
   {
    "uri": "day/rozhdestvenskiy-uzhin-kruiz-po-neve",
    "title": "Рождественский ужин-круиз по Неве",
@@ -35,21 +95,6 @@
    ]
   },
   {
-   "uri": "day/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki",
-   "title": "Прогулка по Неве на теплоходе «Ломоносов» в новогодние праздники",
-   "price_from": 1500,
-   "duration": "1 час 30 минут",
-   "duration_sec": 7199,
-   "img": "https://nevatrip.ru/assets/img/e/day/lomonosov-novogodnie-prazdniki-sm.jpg",
-   "next_time": 1798797600,
-   "tags": [],
-   "format": "",
-   "photo": "img/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki.jpg",
-   "photo_xl": "img/xl/progulka-po-neve-na-teplohode-lomonosov-v-novogodnie-prazdniki.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
    "uri": "day/progulka-s-ekskursiey-na-teplohode-zimoy",
    "title": "Новогодняя экскурсия по Неве",
    "price_from": 1800,
@@ -77,21 +122,6 @@
     5,
     6
    ]
-  },
-  {
-   "uri": "day/novogodnij-imperskij-peterburg",
-   "title": "Новогодний Имперский Петербург",
-   "price_from": 1690,
-   "duration": "1 час 10 минут",
-   "duration_sec": 7198,
-   "img": "https://nevatrip.ru/assets/img/e/day/novogodnij-imperskij-teplohod.jpg",
-   "next_time": 1798797600,
-   "tags": [],
-   "format": "",
-   "photo": "img/novogodnij-imperskij-peterburg.jpg",
-   "photo_xl": "img/xl/novogodnij-imperskij-peterburg.jpg",
-   "age_min": 0,
-   "days": null
   },
   {
    "uri": "avtobusnye-ehkskursii/elochnyie-igrushki",
@@ -255,21 +285,6 @@
    "format": "",
    "photo": "img/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
    "photo_xl": "img/xl/obzornaya-ekskursiya-i-tropa-deda-moroza.jpg",
-   "age_min": 0,
-   "days": null
-  },
-  {
-   "uri": "day/zimniy-peterburg-s-vody",
-   "title": "Экскурсия на катере с воздушной подушкой «Зимний Петербург с воды»",
-   "price_from": 2490,
-   "duration": "от 40 минут до 1 часа",
-   "duration_sec": 3599,
-   "img": "https://nevatrip.ru/assets/img/e/day/zimniy-peterburg-s-vody.jpg",
-   "next_time": 1800086400,
-   "tags": [],
-   "format": "",
-   "photo": "img/zimniy-peterburg-s-vody.jpg",
-   "photo_xl": "img/xl/zimniy-peterburg-s-vody.jpg",
    "age_min": 0,
    "days": null
   },
